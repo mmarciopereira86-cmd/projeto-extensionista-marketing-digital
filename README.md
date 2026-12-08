@@ -2,33 +2,63 @@
 
 ## 1. Apresentação
 
-Este projeto extensionista tem como objetivo demonstrar a aplicação da tecnologia da informação nos processos de marketing digital, utilizando a plataforma HubSpot para organizar contatos, estruturar oportunidades, automatizar tarefas e acompanhar indicadores.
+Este projeto extensionista tem como objetivo demonstrar a aplicação da Tecnologia da Informação nos processos de marketing digital, utilizando a plataforma HubSpot para desenvolver soluções integradas de presença digital, marketing, relacionamento com contatos, gestão comercial e acompanhamento de indicadores.
 
-A aplicação foi desenvolvida tendo como referência os processos digitais da Clínica Dra. Luiza Lopes.
+A aplicação foi desenvolvida tendo como referência as necessidades e os processos digitais da Clínica Dra. Luiza Lopes, contemplando a implementação de diferentes ferramentas da plataforma HubSpot.
+
+O projeto foi executado remotamente, envolvendo planejamento, configuração das ferramentas, desenvolvimento do site institucional, estruturação dos processos de marketing e vendas, treinamento da equipe e validação das soluções implementadas.
 
 ## 2. Objetivo geral
 
-Aplicar ferramentas de tecnologia da informação para melhorar a organização e o acompanhamento de processos de marketing digital, desde a captação de contatos até a gestão de oportunidades.
+Aplicar ferramentas de Tecnologia da Informação para desenvolver e implementar soluções digitais que contribuam para a presença online, organização dos processos de marketing, relacionamento com contatos, gestão comercial e acompanhamento de indicadores da Clínica Dra. Luiza Lopes.
 
-## 3. Ferramentas utilizadas
+## 3. Ferramentas e tecnologias utilizadas
 
-- HubSpot CRM
-- HubSpot Workflows
-- HubSpot Lists
-- HubSpot Reports
-- GitHub
-- Draw.io
+### Plataforma HubSpot
+
+- HubSpot Content Starter – desenvolvimento e publicação do site institucional.
+- HubSpot Marketing Hub Pro – estruturação das ações de marketing digital, campanhas, segmentação e automações.
+- HubSpot Sales Hub Starter – organização do CRM e dos processos comerciais.
+
+### Ferramentas complementares
+
+- GitHub – versionamento e documentação do projeto.
+- Draw.io – elaboração de diagramas e representação dos processos.
+- Microsoft Teams – reuniões, demonstrações e treinamentos remotos.
 
 ## 4. Solução implementada
 
-O projeto contempla:
+O projeto contempla a integração de três frentes principais:
 
-- Análise do formulário de contato do site.
-- Organização e segmentação de contatos por listas.
-- Automação da classificação de novos interessados.
-- Criação automática de tarefas de acompanhamento.
-- Estruturação de pipeline de oportunidades.
-- Desenvolvimento de painel com sete relatórios de indicadores.
+### 4.1. Desenvolvimento do site institucional
+
+- Desenvolvimento do site da Clínica Dra. Luiza Lopes utilizando o HubSpot Content Starter.
+- Organização das páginas e conteúdos institucionais.
+- Apresentação dos serviços, procedimentos e informações da clínica.
+- Ajustes de conteúdo e estrutura durante as reuniões de validação.
+- Publicação do site, que se encontra disponível na internet.
+
+### 4.2. Marketing digital
+
+- Configuração dos recursos do HubSpot Marketing Hub Pro.
+- Organização e segmentação de contatos.
+- Estruturação das ações de comunicação e campanhas.
+- Configuração de automações e fluxos de trabalho.
+- Acompanhamento das informações relacionadas às ações de marketing.
+
+### 4.3. CRM e gestão comercial
+
+- Organização dos contatos no HubSpot CRM.
+- Estruturação do pipeline de oportunidades.
+- Organização das etapas de acompanhamento comercial.
+- Configuração de tarefas para acompanhamento de interessados.
+- Utilização dos recursos do HubSpot Sales Hub Starter.
+
+### 4.4. Indicadores e acompanhamento
+
+- Desenvolvimento de painéis para acompanhamento dos processos.
+- Organização de indicadores relacionados a contatos, marketing, oportunidades, negócios e atividades comerciais.
+- Estruturação de 13 painéis de indicadores para apoiar o acompanhamento e a análise das informações.
 
 ## 5. Documentação técnica
 
@@ -48,54 +78,77 @@ Consulte os documentos e diagramas utilizados no desenvolvimento do projeto:
 
 ## 6. Evidências da implementação
 
-As capturas de tela estão organizadas no repositório para demonstrar as configurações realizadas no HubSpot, desde a captação de interessados até o acompanhamento das oportunidades e dos indicadores.
+As evidências do projeto estão organizadas no repositório e demonstram as atividades realizadas na plataforma HubSpot, o desenvolvimento do site, as configurações implementadas e os treinamentos realizados remotamente com a equipe da clínica.
 
-### 6.1. Formulário de captação
+### 6.1. Site institucional
 
-O formulário existente no site da Clínica Dra. Luiza Lopes foi utilizado como ponto de entrada para a captação de interessados. Ele contém campos de nome, telefone/WhatsApp, e-mail e mensagem, com integração ao HubSpot.
+O site institucional foi desenvolvido utilizando o HubSpot Content Starter e publicado, encontrando-se disponível na internet.
+
+As atividades envolveram a construção das páginas, organização dos conteúdos, apresentação dos serviços e realização de ajustes durante as reuniões de validação.
+
+- Endereço público do site: [INSERIR LINK DO SITE]
+- Evidências do desenvolvimento e publicação: `evidencias/site/`
+
+### 6.2. Formulário de captação
+
+O formulário existente no site da Clínica Dra. Luiza Lopes foi utilizado como ponto de entrada para a captação de interessados, com campos destinados à identificação e ao contato.
 
 - [Descrição do formulário](evidencias/formulario/descricao.md)
 - [Formulário de captação do site](evidencias/formulario/06-formulario-captacao-site.png)
 
-### 6.2. Automação HubSpot
+### 6.3. Automação HubSpot
 
-Foi configurado um workflow para classificar os contatos recebidos pelo formulário e criar automaticamente uma tarefa de acompanhamento.
+Foram configurados recursos de automação para apoiar a organização e o acompanhamento dos contatos recebidos pela clínica.
 
 - [Workflow – Classificação de contatos](evidencias/workflow/01-workflow-classificacao-de-contatos.png)
 - [Workflow – Criação de tarefa](evidencias/workflow/02-workflow-criacao-tarefa.png)
 
-### 6.3. Segmentação de contatos
+### 6.4. Segmentação de contatos
 
-Foram criadas listas para organizar os contatos de acordo com sua origem, tipo e status.
+Foram utilizadas listas para organizar os contatos de acordo com critérios de segmentação e acompanhamento.
 
 - [Listas de segmentação](evidencias/segmentacao/03-listas-segmentacao.png)
 - [Documentação da segmentação](documentacao/segmentacao.md)
 
-### 6.4. Pipeline de oportunidades
+### 6.5. Pipeline de oportunidades
 
-Foi estruturado um pipeline para organizar as etapas de atendimento, desde o novo interessado até a realização da avaliação ou a não conversão.
+Foi estruturado um pipeline para organizar as etapas do processo comercial e acompanhar a evolução das oportunidades.
 
 - [Pipeline de oportunidades](pipeline/04-pipeline-oportunidades.png)
 - [Documentação do pipeline](pipeline/descricao.md)
 
-### 6.5. Indicadores de marketing digital
+### 6.6. Indicadores de marketing digital
 
-Foi criado um painel com sete relatórios para acompanhar informações relacionadas aos contatos, origem, status dos leads, oportunidades, negócios e tarefas de acompanhamento.
+Foram desenvolvidos 13 painéis de indicadores para apoiar o acompanhamento das informações e dos processos da clínica.
 
-- [Painel de indicadores – Parte 1](indicadores/05-painel-indicadores-parte-1.png)
-- [Painel de indicadores – Parte 2](indicadores/05-painel-indicadores-parte-2.png)
-- [Painel de indicadores – Parte 3](indicadores/05-painel-indicadores-parte-3.png)
-- [Painel de indicadores – Parte 4](indicadores/05-painel-indicadores-parte-4.png)
+- [Documentação dos indicadores](documentacao/indicadores.md)
+- Evidências dos painéis: `indicadores/`
+
+### 6.7. Treinamentos e validações remotas
+
+Foram realizadas reuniões remotas com representantes da clínica para demonstração das funcionalidades, orientação de uso, apresentação das configurações e validação dos ajustes realizados.
+
+As gravações registram atividades relacionadas ao CRM, marketing, controle de estoque, receitas médicas, desenvolvimento do site e treinamento da equipe.
+
+- Evidências das reuniões e treinamentos: `evidencias/treinamentos/`
 
 ## 7. Resultados e validação
 
-Foram configurados recursos de CRM, segmentação, automação, gestão de oportunidades e relatórios no HubSpot. As evidências e os registros apresentados na documentação permitem acompanhar a estrutura implementada e os dados observados durante a validação.
+A implementação resultou na disponibilização de um site institucional publicado, na estruturação dos recursos de marketing digital e na organização dos processos de CRM e gestão comercial da Clínica Dra. Luiza Lopes.
 
-O painel de indicadores reúne sete relatórios para acompanhar informações relacionadas à captação de contatos, origem, status dos leads, oportunidades, negócios e tarefas de acompanhamento.
+Também foram desenvolvidos 13 painéis de indicadores para apoiar o acompanhamento das informações e dos processos implementados.
 
-## 8. Considerações
+As reuniões e os treinamentos remotos permitiram apresentar as soluções à equipe, realizar ajustes e orientar os usuários sobre a utilização das ferramentas.
 
-A experiência demonstra como ferramentas de tecnologia da informação podem apoiar a organização de processos de marketing digital, facilitar o acompanhamento de interessados e oferecer informações para apoiar decisões.
+As evidências técnicas e os registros das reuniões documentam as atividades desenvolvidas e as entregas realizadas.
+
+## 8. Considerações finais
+
+O projeto demonstra como a Tecnologia da Informação pode ser aplicada ao marketing digital por meio da integração de ferramentas de desenvolvimento web, automação, CRM, gestão comercial e análise de indicadores.
+
+A experiência permitiu aplicar conhecimentos de Gestão da Tecnologia da Informação em um contexto real, contribuindo para a transformação digital da Clínica Dra. Luiza Lopes.
+
+A execução remota também possibilitou a realização de reuniões, demonstrações e treinamentos, promovendo a transferência de conhecimento e a capacitação da equipe para utilização das soluções implementadas.
 
 ---
 
