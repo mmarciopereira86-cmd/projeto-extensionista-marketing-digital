@@ -7,7 +7,7 @@ Este arquivo reúne os endereços públicos relacionados ao projeto e identifica
 | Recurso | URL | Observação |
 |---|---|---|
 | Repositório do projeto | https://github.com/mmarciopereira86-cmd/projeto-extensionista-marketing-digital | Documentação acadêmica, técnica e registros públicos do projeto |
-| Site institucional da Clínica Dra. Luiza Lopes | A confirmar | O responsável pelo projeto confirmou que o site foi publicado e está no ar. Inserir o endereço público definitivo após conferência. |
+| Site institucional da Clínica Dra. Luiza Lopes | https://www.draluizalopes.com/ | Site institucional publicado da Clínica Dra. Luiza Lopes |
 
 ## 2. Documentação oficial da HubSpot
 
@@ -45,4 +45,4 @@ Este arquivo reúne os endereços públicos relacionados ao projeto e identifica
 - Não publicar endereços administrativos que exponham áreas internas ou dados da clínica.
 - Não registrar credenciais, tokens, senhas ou códigos de autenticação.
 - Não incluir links que permitam acesso a dados pessoais, clínicos, financeiros ou comerciais.
-- Antes de inserir a URL definitiva do site, confirmar que o endereço abre publicamente e corresponde à versão institucional publicada.
+- Manter a URL do site atualizada caso o domínio institucional seja alterado.
