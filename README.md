@@ -53,7 +53,7 @@ O site institucional foi confirmado como publicado e no ar pelo responsável pel
 
 ## Indicadores e painéis
 
-O responsável pelo projeto informou a existência de 13 painéis. Os arquivos [painel-01.md a painel-13.md](indicadores/README.md) são fichas de inventário ainda pendentes de conferência individual na plataforma. A quantidade informada não deve ser confundida com uma lista de 13 painéis já identificados e validados.
+O responsável pelo projeto informou a existência de 13 painéis. O [inventário e as fichas individuais](indicadores/README.md) descrevem os arquivos painel-01.md a painel-13.md, ainda pendentes de conferência individual na plataforma. A quantidade informada não deve ser confundida com uma lista de 13 painéis já identificados e validados.
 
 ## Evidências e diagramas
 
