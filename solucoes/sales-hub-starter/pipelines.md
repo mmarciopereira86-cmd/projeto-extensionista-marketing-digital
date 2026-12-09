@@ -271,6 +271,8 @@ As informações demonstradas para cada parcela incluíam:
 
 Durante a demonstração, o status inicial da parcela foi apresentado como Pendente. Os campos de data e valor efetivamente recebidos deveriam ser preenchidos quando o repasse fosse identificado, conforme a rotina demonstrada.
 
+Há uma diferença de nomenclatura entre os registros consultados: este documento registra **Pendente** como status inicial demonstrado, enquanto documentacao/11-controle-financeiro.md descreve exemplos com status inicial **A Receber**. As fontes não permitem concluir se os termos correspondiam a etapas do pipeline diferentes, a uma propriedade de status ou a versões distintas da configuração. Portanto, não devem ser tratados como sinônimos até que o campo e a etapa atuais sejam conferidos diretamente no HubSpot.
+
 ### 8.4 Data prevista e data efetiva
 
 A equipe recebeu orientação para distinguir a data prevista de entrada do valor e a data efetiva em que o recebimento fosse registrado.
