@@ -2,253 +2,382 @@
 
 ## 1. Objetivo
 
-Este documento descreve a organização do CRM e dos processos comerciais apresentados durante o projeto da Clínica Dra. Luiza Lopes. O foco está na classificação dos contatos, no acompanhamento da jornada comercial, nos dados associados aos registros e na organização de negócios por meio de pipelines.
+Este documento consolida a utilização do CRM e a organização dos processos comerciais apresentados no projeto da Clínica Dra. Luiza Lopes, com foco no HubSpot Sales Hub Starter.
 
-A solução confirmada para a frente de CRM e processos comerciais foi o **HubSpot Sales Hub Starter**. As reuniões e os treinamentos também apresentaram recursos do ambiente HubSpot relacionados a contatos, caixa de entrada, comunicação, negócios, visualizações e automações.
+São descritas a estrutura de contatos e empresas, a classificação dos relacionamentos, a jornada de leads, o acompanhamento de consultas, a organização de negócios por pipelines, a associação entre registros e as automações demonstradas.
 
-A descrição considera principalmente os treinamentos realizados em 05/08/2026 e 06/08/2026 e a reunião de 09/10/2026. Os exemplos reais exibidos durante essas reuniões não são reproduzidos neste documento, para preservar a privacidade de pacientes e da equipe.
+O conteúdo foi consolidado a partir das reuniões de implementação e validação de 13/05/2026, 16/06/2026, 16/07/2026, 20/07/2026, 28/07/2026, 05/08/2026, 06/08/2026 e 09/10/2026.
 
-## 2. Organização dos contatos no CRM
+Este documento apresenta uma visão acadêmica e consolidada. Os detalhes das propriedades, etapas, campos e workflows estão nos arquivos técnicos da pasta Sales Hub Starter. A existência de uma funcionalidade demonstrada em reunião não comprova, por si só, que ela continue ativa ou que todos os registros estejam atualizados.
 
-### 2.1 Classificação do tipo de contato
+## 2. Solução utilizada e finalidade do CRM
 
-No treinamento de 05/08/2026, foi apresentada a classificação dos registros para evitar que todos os contatos fossem tratados da mesma forma.
+O **HubSpot Sales Hub Starter** foi utilizado como base para organizar os registros de CRM e apoiar os processos de atendimento e acompanhamento comercial da clínica.
 
-A orientação demonstrada diferenciava:
-- **Lead:** pessoa que entrou na base e ainda não se tornou paciente;
-- **Paciente:** pessoa que já passou a ser atendida pela clínica;
-- **Fornecedor, parceiro ou funcionário:** outros tipos de relacionamento que não devem ser classificados automaticamente como lead ou paciente.
+No ambiente apresentado, o CRM foi utilizado para:
+- centralizar contatos e empresas;
+- identificar leads, pacientes, fornecedores, parceiros e funcionários;
+- registrar a origem dos contatos;
+- acompanhar o ciclo de vida e o status comercial;
+- armazenar informações relacionadas a consultas e procedimentos;
+- associar negócios a contatos e empresas;
+- organizar procedimentos, protocolos e processos financeiros em pipelines;
+- consultar atividades e interações relacionadas aos contatos.
 
-Essa classificação ajuda a equipe a identificar a natureza do relacionamento registrado no CRM e a evitar que contatos operacionais ou comerciais sejam tratados como potenciais pacientes.
+O objeto de negócios foi utilizado para finalidades mais amplas que uma oportunidade comercial tradicional. No contexto da clínica, os negócios também representavam procedimentos, protocolos e registros financeiros. Por isso, cada registro deve ser interpretado conforme seu pipeline.
 
-### 2.2 Origem do contato e indicação
+## 3. Estrutura de registros: contatos, empresas e negócios
 
-Também foi demonstrada a propriedade de origem do contato, utilizada para registrar de onde veio o relacionamento. Entre os exemplos citados no treinamento estavam chatbot, ligação, formulário, e-mail e Google.
+As reuniões apresentaram três objetos principais:
 
-A reunião orientou o uso do campo de indicação: quando a pessoa que indicou já existe como contato no CRM e a relação pode ser associada ao registro existente, não seria necessário duplicar a informação em outro campo de texto. O preenchimento manual da indicação seria utilizado quando a pessoa que indicou não estivesse previamente cadastrada.
+| Objeto | Utilização observada no projeto |
+|---|---|
+| Contatos | Pessoas relacionadas à clínica, incluindo leads, pacientes, funcionários, fornecedores e parceiros |
+| Empresas | Organizações relacionadas à clínica, como fornecedores e empresas parceiras |
+| Negócios | Registros organizados em pipelines para procedimentos, protocolos e processos financeiros |
 
-### 2.3 Fase do ciclo de vida e status do lead
+Os contatos permitiam centralizar dados pessoais, canais de comunicação, origem, interesse, classificação comercial e histórico de relacionamento.
 
-O treinamento de 05/08/2026 diferenciou a fase do ciclo de vida do contato e o status comercial do lead.
+As empresas eram utilizadas para organizar informações empresariais e associar pessoas à respectiva organização. Os negócios eram utilizados para acompanhar processos com etapas e propriedades próprias, conforme o pipeline selecionado.
 
-A explicação apresentada foi:
-- a **fase do ciclo de vida** informa a situação mais ampla do relacionamento, incluindo a distinção entre paciente ativo e paciente inativo;
-- o **status do lead** acompanha o andamento comercial do contato até que ele se torne paciente ou seja considerado perdido.
+## 4. Classificação e organização dos contatos
 
-Na demonstração, a jornada comercial foi explicada com etapas como novo contato, tentativa de contato/conversa, atendimento pelo WhatsApp, agendamento e perda quando não há conversão ou interesse.
+### 4.1 Tipo de contato
 
-A reunião também discutiu a classificação de pacientes inativos. A equipe comentou que o intervalo de retorno depende do procedimento realizado, mencionando que alguns tratamentos possuem ciclos mais longos. Por isso, não se estabelece neste documento um prazo universal para classificar alguém como inativo: o critério precisa respeitar a rotina e a recorrência dos serviços da clínica.
+Na validação de julho de 2026, foi apresentada uma propriedade personalizada para diferenciar a natureza do relacionamento:
 
-## 3. Propriedades e informações associadas aos contatos
+| Tipo | Utilização apresentada |
+|---|---|
+| Lead | Pessoa cadastrada ou interessada que ainda não se tornou paciente |
+| Paciente | Pessoa que já passou a ser atendida pela clínica |
+| Fornecedor | Contato relacionado ao fornecimento de produtos ou serviços |
+| Parceiro | Pessoa ou organização vinculada a uma parceria |
+| Funcionário | Integrante da equipe da clínica |
+| Outro | Situação que não se enquadra nas demais classificações |
 
-Os treinamentos apresentaram propriedades utilizadas para registrar informações de relacionamento, interesse e atendimento.
+A classificação tinha como finalidade evitar que todos os registros fossem tratados como potenciais pacientes e permitir a distinção entre relacionamentos comerciais, administrativos e de atendimento.
 
-Entre os campos discutidos estavam:
-- origem do contato;
-- pessoa que realizou a indicação, quando aplicável;
+### 4.2 Origem do contato
+
+Foi demonstrada uma propriedade para registrar como a pessoa chegou à clínica. Entre as opções apresentadas estavam:
+- indicação;
+- presencial;
+- WhatsApp;
+- TikTok;
+- Instagram;
+- Facebook;
+- Google;
+- e-mail;
+- formulário;
+- chatbot;
+- ligação.
+
+A origem deveria representar o canal efetivamente utilizado. Quando não fosse possível identificar a origem com segurança, a orientação era deixar o campo sem preenchimento, em vez de selecionar uma opção presumida.
+
+Foi demonstrado também o uso do campo de indicação. Quando a pessoa que realizou a indicação já existia como contato no CRM, era possível associar o registro existente; quando não existia, a informação poderia ser registrada manualmente.
+
+### 4.3 Fase do ciclo de vida
+
+A fase do ciclo de vida representava a situação mais ampla do relacionamento com a clínica. As classificações apresentadas incluíam:
+- **Novo contato:** pessoa recém-cadastrada, ainda sem consulta realizada;
+- **Paciente ativo:** pessoa que já realizou consulta ou passou a ser atendida;
+- **Paciente inativo:** paciente sem retorno por um período, conforme os critérios operacionais adotados.
+
+As reuniões alertaram que o período de inatividade não deveria ser aplicado da mesma forma a todos os tratamentos. A duração do ciclo de retorno depende do procedimento ou protocolo realizado. Por isso, este documento não estabelece um prazo universal para classificar um paciente como inativo.
+
+### 4.4 Status do lead
+
+O status do lead acompanhava o avanço comercial do contato. As etapas apresentadas foram:
+- **Novo:** contato recém-recebido;
+- **Tentativa de contato:** a equipe iniciou a comunicação;
+- **Em atendimento:** existe conversa ativa, mas ainda não há consulta agendada;
+- **Agendado:** a consulta foi efetivamente agendada ou confirmada;
+- **Perdido:** não houve conversão em consulta, conforme a situação analisada.
+
+Tipo de contato, fase do ciclo de vida e status do lead são propriedades diferentes. A equipe recebeu orientação para mantê-las coerentes com o histórico real de cada pessoa.
+
+## 5. Jornada comercial e atendimento
+
+A jornada apresentada nas reuniões de julho e agosto seguia uma sequência de atualização do CRM:
+
+1. receber ou cadastrar o contato;
+2. conferir se já existe registro para evitar duplicidade;
+3. identificar a origem, quando conhecida;
+4. classificar o tipo de contato;
+5. atribuir o proprietário à pessoa que assumirá o atendimento;
+6. registrar a tentativa de comunicação;
+7. atualizar para Em atendimento quando houver conversa ativa;
+8. registrar o interesse e as informações necessárias;
+9. avançar para Agendado quando existir consulta efetivamente marcada;
+10. atualizar o tipo de contato e o ciclo de vida quando houver conversão em paciente;
+11. manter o histórico de consultas, procedimentos e interações atualizado.
+
+A reunião de 20/07/2026 reforçou que uma conversa ou tentativa de contato, por si só, não representa agendamento. O status Agendado deveria ser utilizado somente quando a consulta estivesse efetivamente marcada ou confirmada.
+
+A estrutura detalhada da jornada está em [solucoes/sales-hub-starter/processos-comerciais.md](../solucoes/sales-hub-starter/processos-comerciais.md).
+
+## 6. Proprietário do contato e responsabilidades
+
+No treinamento de 16/06/2026, foi demonstrado que contatos criados automaticamente pelo formulário do site poderiam surgir sem proprietário definido. A orientação foi atribuir o contato à pessoa que efetivamente assumiria o atendimento.
+
+Na criação manual, o HubSpot podia preencher inicialmente o proprietário com o usuário conectado. A equipe deveria conferir se essa pessoa era realmente responsável pelo relacionamento.
+
+As reuniões também apresentaram uma divisão funcional entre:
+- responsável pelo primeiro contato, triagem e agendamento;
+- responsável pela conferência dos agendamentos e criação dos negócios de procedimentos ou protocolos;
+- equipe responsável por registrar o resultado do atendimento;
+- responsável pelo acompanhamento financeiro;
+- responsáveis pela atualização da base e dos dados cadastrais.
+
+A documentação descreve essas funções sem fixar nomes individuais como responsáveis permanentes, pois a distribuição atual de tarefas deve ser confirmada com a clínica.
+
+## 7. Dados cadastrais e propriedades de atendimento
+
+As reuniões de implementação e validação abordaram a revisão de dados cadastrais e a padronização de propriedades.
+
+Entre as informações apresentadas estavam:
+- nome;
+- e-mail;
+- telefone;
+- WhatsApp;
+- data de nascimento;
+- endereço e complemento;
+- origem;
 - tipo de contato;
 - fase do ciclo de vida;
 - status do lead;
-- procedimento de interesse;
-- quantidade de sessões;
-- situação do tratamento;
-- data e horário de consulta;
+- interesse ou categoria de procedimento;
+- tipo e status da consulta;
+- data e horário da consulta;
 - profissional responsável.
 
-No treinamento de 05/08/2026, foi demonstrada a possibilidade de selecionar mais de um procedimento de interesse. Também foi explicado que, quando houver protocolos com mais de uma sessão, a equipe deve informar a quantidade correspondente e atualizar a situação do tratamento conforme o processo apresentado.
+Na reunião de 28/07/2026, foi demonstrada uma distinção visual entre propriedades nativas e personalizadas no ambiente. A documentação técnica registra essa distinção como referência da tela apresentada, sem tratá-la como classificação funcional dos dados.
 
-### 3.1 Limitação identificada no registro de múltiplos procedimentos
+Também foi apresentada uma limitação na visualização de consultas com vários procedimentos no mesmo dia, realizados por profissionais diferentes e em horários distintos. Embora fosse possível selecionar mais de um procedimento e mais de um profissional, a associação individual entre cada procedimento, profissional e horário não ficava suficientemente clara. A necessidade de uma propriedade ou estrutura complementar foi discutida, mas sua conclusão posterior não está comprovada nas gravações consultadas.
 
-Durante o mesmo treinamento, a clínica apresentou um cenário em que um contato poderia realizar mais de um procedimento no mesmo dia, com profissionais diferentes e horários distintos.
+## 8. Empresas e associações
 
-A configuração apresentada permitia registrar mais de um procedimento e mais de um profissional, mas a associação entre cada procedimento específico e seu respectivo profissional/horário não ficava suficientemente clara na visualização demonstrada.
+Os registros de empresas foram utilizados para organizar fornecedores, organizações relacionadas e vínculos profissionais.
 
-Foi discutida a necessidade de uma propriedade adicional ou de uma estrutura complementar para registrar essa relação de forma mais precisa. A transcrição comprova que a necessidade foi identificada e discutida; não comprova, por si só, que a alteração tenha sido implementada posteriormente.
+Na reunião de 20/07/2026, foram apresentados campos empresariais como nome, razão social, CNPJ, domínio ou site, e-mail, telefone, setor, endereço, responsável e redes sociais, quando disponíveis.
 
-## 4. Preferências e permissões de comunicação no cadastro
+Também foi demonstrada a associação entre contatos e empresas. Um exemplo apresentado foi a associação dos integrantes da equipe ao registro da clínica, permitindo consultar as pessoas vinculadas diretamente na ficha empresarial.
 
-No treinamento de 05/08/2026, também foram demonstradas as preferências de comunicação associadas ao contato, incluindo opções de assinatura para e-mail e WhatsApp.
+O treinamento apresentou ainda o recurso de enriquecimento de dados de empresas, que podia sugerir informações como site, logotipo, endereço, setor e redes sociais. A orientação foi revisar individualmente os dados recuperados, pois poderiam estar incompletos ou desatualizados.
 
-Foram explicadas categorias distintas para comunicações informativas e promocionais, bem como a consulta ao histórico de alterações das preferências. A equipe recebeu orientação sobre a necessidade de verificar o canal e a situação de assinatura antes de utilizar o contato em comunicações.
+A documentação não afirma que todos os registros empresariais estejam completos ou que todos os dados enriquecidos tenham sido validados.
 
-A reunião também demonstrou como atualizar as preferências de comunicação de um registro e como o próprio destinatário poderia gerenciar ou cancelar determinados recebimentos.
+## 9. Caixa de entrada, WhatsApp e histórico de interações
 
-Este documento registra a orientação operacional observada no CRM. A descrição das campanhas, listas e atividades de marketing está detalhada em `documentacao/07-marketing-digital.md`. Não se apresenta aqui uma auditoria jurídica ou uma validação integral de conformidade dos cadastros.
+Os treinamentos de junho e agosto demonstraram a utilização da caixa de entrada do HubSpot para consultar conversas e interações relacionadas aos contatos.
 
-## 5. Acompanhamento de contatos e histórico de relacionamento
-
-Os treinamentos de junho e agosto apresentaram formas de consultar informações associadas aos contatos, incluindo interações por canais digitais, formulários e atividades de comunicação.
-
-Na demonstração de 06/08/2026, foi apresentada uma área de acompanhamento com informações relacionadas a:
-- visitas registradas ao site;
-- quantidade de visitas e páginas consultadas;
-- envio de formulários;
-- origem identificada para o contato;
-- atividades de e-mail marketing;
-- pontuação de leads apresentada no ambiente.
-
-Também foi demonstrada a consulta do histórico de conversas e das interações vinculadas ao contato, incluindo o acesso à caixa de entrada do HubSpot.
-
-Esses recursos foram apresentados como formas de reunir informações de relacionamento em um mesmo registro. Os dados individuais exibidos na reunião não são reproduzidos neste repositório.
-
-## 6. Caixa de entrada e atendimento por WhatsApp
-
-Os treinamentos de junho e agosto demonstraram o uso da caixa de entrada do HubSpot para consultar conversas e interações de WhatsApp.
-
-Os registros abordaram:
-- acesso à caixa de entrada;
-- consulta e continuidade das conversas;
-- visualização do histórico vinculado ao contato;
+Foram apresentados:
+- consulta de conversas;
+- continuidade do atendimento;
+- acesso ao histórico de mensagens;
 - utilização de modelos de mensagens;
-- associação entre o contato e as informações de atendimento.
+- associação entre conversa e registro do contato;
+- consulta de interações originadas em canais digitais.
 
-A reunião de 06/08/2026 também apresentou o acesso ao histórico da conversa a partir da ficha do contato, evitando que a equipe precisasse procurar manualmente a conversa em diferentes locais.
+Em 06/08/2026, foi demonstrada a possibilidade de consultar mensagens diretas, comentários e menções do Instagram na área social conectada ao HubSpot. Quando uma pessoa demonstrasse interesse real por mensagem direta, a equipe poderia criar um contato no CRM, registrar a origem como Instagram, classificar inicialmente como Lead e atribuir um responsável quando necessário.
 
-Os modelos de mensagens e a preparação de campanhas de comunicação são descritos com mais detalhes em `documentacao/07-marketing-digital.md`.
+Os modelos de WhatsApp, aprovações da Meta e campanhas de comunicação estão detalhados em [07-marketing-digital.md](07-marketing-digital.md) e na documentação específica do Marketing Hub Pro.
 
-## 7. Pipelines de negócios apresentados
+## 10. Preferências de comunicação
 
-### 7.1 Visão geral
+No treinamento de 05/08/2026, foram demonstradas preferências e assinaturas de comunicação relacionadas a e-mail e WhatsApp, incluindo categorias de comunicação informativa e promocional.
 
-Na reunião de 09/10/2026, foram apresentados quatro pipelines de negócios no ambiente HubSpot:
+A equipe recebeu orientação para consultar a situação de assinatura e o canal adequado antes de utilizar um contato em comunicações. Também foi demonstrado que o destinatário poderia gerenciar ou cancelar determinados recebimentos.
 
-1. Procedimentos;
-2. Protocolos;
-3. Contas a pagar;
-4. Contas a receber.
+Este registro descreve a orientação operacional apresentada no CRM. Não representa auditoria jurídica nem validação integral de conformidade dos cadastros e das comunicações.
 
-A distinção explicada durante o treinamento foi que procedimentos representavam serviços sem recorrência, enquanto protocolos estavam relacionados a tratamentos com sessões ou etapas recorrentes. Contas a pagar foram apresentadas para o acompanhamento de despesas com fornecedores, e contas a receber para o acompanhamento de valores a receber, incluindo pagamentos associados a vendas parceladas.
+## 11. Pipelines de negócios
 
-### 7.2 Pipeline de procedimentos
+### 11.1 Evolução da estrutura
 
-O pipeline de procedimentos foi apresentado para acompanhar negócios relacionados a procedimentos realizados pela clínica que não foram classificados como protocolos recorrentes.
+A estrutura de pipelines foi ampliada ao longo da implementação.
 
-A estrutura permite organizar os registros em etapas e acompanhar a situação do negócio. Na reunião, também foi demonstrada uma automação que atualizava o status do procedimento quando o negócio era fechado como consulta realizada.
-
-Os nomes exatos das etapas e as regras completas de movimentação deverão ser registrados em `solucoes/sales-hub-starter/pipelines.md` após conferência da configuração atual.
-
-### 7.3 Pipeline de protocolos
-
-O pipeline de protocolos foi apresentado para organizar tratamentos recorrentes, com mais de uma sessão ou etapa de acompanhamento.
-
-O treinamento relacionou o protocolo às informações de quantidade de sessões e ao acompanhamento das parcelas ou recebimentos correspondentes. A equipe também discutiu a necessidade de simplificar o lançamento de parcelas associadas a procedimentos e protocolos parcelados.
-
-### 7.4 Pipeline de contas a pagar
-
-O pipeline de contas a pagar foi apresentado para organizar compromissos financeiros relacionados a fornecedores e faturas.
-
-Na reunião de 09/10/2026, foi demonstrado um workflow associado à identificação de faturas vencidas e à atualização de sua situação. O processo e seus campos serão descritos com mais profundidade em `processos/contas-a-pagar.md`.
-
-### 7.5 Pipeline de contas a receber
-
-O pipeline de contas a receber foi apresentado para acompanhar pagamentos de vendas e valores a receber. O treinamento explicou sua relação com registros de procedimentos e protocolos, incluindo parcelamentos.
-
-Foram demonstradas duas visualizações para filtrar registros parcelados por período, com foco no acompanhamento dos lançamentos do dia ou do mês. Na reunião, a integrante da equipe informou que ainda começaria a utilizar a rotina de lançamentos, embora já tivesse visualizado as novas visualizações.
-
-A reunião também apresentou um workflow de liquidação de pagamentos de vendas. Os relatórios financeiros foram consultados durante o encontro, mas uma das visualizações não apresentou todos os valores esperados naquele momento, o que motivou uma conferência adicional. Por isso, os relatórios não são tratados como integralmente validados apenas com base nessa reunião.
-
-## 8. Associação e identificação de registros
-
-Na apresentação de 09/10/2026, foi demonstrado que os negócios podiam ser associados a contatos e que o HubSpot exibia rótulos para diferenciar registros relacionados a pacientes, procedimentos, protocolos e contas a receber.
-
-Foi explicado que parte desses rótulos era atribuída automaticamente no ambiente, facilitando a identificação do tipo de negócio associado ao contato.
-
-A documentação registra o comportamento demonstrado, sem reproduzir nomes, valores ou dados financeiros dos registros reais utilizados como exemplo.
-
-## 9. Visualizações e rotinas de acompanhamento
-
-A reunião de 09/10/2026 mostrou duas visualizações criadas para facilitar a consulta de lançamentos parcelados por período.
-
-O objetivo apresentado foi permitir que a equipe localizasse registros relacionados a parcelas do dia ou do mês, reduzindo a necessidade de localizar cada negócio individualmente.
-
-A integrante da equipe confirmou que havia visto as visualizações, mas informou que ainda começaria a realizar os lançamentos pela rotina apresentada. Assim, a criação e a apresentação das visualizações estão documentadas, enquanto o uso continuado pela equipe não é afirmado como validado naquela reunião.
-
-## 10. Automações relacionadas aos processos comerciais
-
-Na reunião de 09/10/2026 foram apresentados workflows organizados em pastas relacionadas a contas a pagar, contas a receber e procedimentos.
-
-Entre os exemplos explicados estavam:
-- atualização da situação de faturas vencidas no processo de contas a pagar;
-- liquidação ou atualização de pagamentos de vendas no processo de contas a receber;
-- atualização do status de um procedimento quando o negócio fosse fechado como consulta realizada.
-
-A mesma reunião tratou da solicitação para criar automaticamente os registros de parcelas quando um procedimento ou protocolo fosse parcelado. Foi discutida uma alternativa baseada no preenchimento de propriedades como forma de pagamento, condição, quantidade e valor da parcela.
-
-O responsável pelo projeto relatou uma limitação da licença para cenários com maior quantidade de parcelas e informou que precisaria realizar novos testes. A validação da automação para todos os cenários de parcelamento não é comprovada pela transcrição.
-
-O inventário detalhado de gatilhos, condições e ações deve ser complementado em `documentacao/09-automacoes-e-workflows.md` e nos documentos dos processos correspondentes.
-
-## 11. Processos relacionados, mas documentados separadamente
-
-Na reunião de 09/10/2026 também foram apresentados dois pipelines relacionados à movimentação de estoque: entrada e saída.
-
-Embora tenham sido demonstrados no mesmo ambiente HubSpot, esses pipelines pertencem ao processo operacional de controle de estoque e são descritos separadamente em `documentacao/10-controle-de-estoque.md` e `processos/controle-de-estoque.md`.
-
-Da mesma forma, receitas médicas e demais rotinas operacionais são tratadas em seus documentos próprios. A presença de um processo no ambiente HubSpot não significa que ele seja, por definição, uma etapa do funil comercial.
-
-## 12. Cronologia das atividades de CRM e processos comerciais
-
-| Data | Registro | Conteúdo relacionado ao CRM e aos processos comerciais |
+| Data | Estrutura apresentada | Observação |
 |---|---|---|
-| 16/06/2026 | Treinamento de atendimento e CRM | Demonstração de formulários, criação de contatos, caixa de entrada e conversas |
-| 18/06/2026 | Treinamento de CRM e WhatsApp | Orientação sobre registros e utilização da caixa de entrada |
-| 05/08/2026 | Treinamento de CRM | Classificação de contatos, origem, ciclo de vida, status do lead e propriedades de atendimento |
-| 06/08/2026 | Treinamento HubSpot | Apresentação de acompanhamento, histórico de interações e pontuação de leads |
-| 09/10/2026 | Treinamento de processos e negócios | Apresentação dos quatro pipelines, visualizações, associações, workflows e pendências |
+| 16/07/2026 | Procedimentos, Protocolos e Financeiro | Estrutura inicial demonstrada |
+| 20/07/2026 | Revisão de Procedimentos e Protocolos | Orientação para rever negócios antigos e transferir registros de protocolos |
+| 09/10/2026 | Procedimentos, Protocolos, Contas a pagar e Contas a receber | Processo financeiro apresentado em dois pipelines separados |
+| 09/10/2026 | Entrada e Saída de estoque | Dois pipelines adicionais para movimentações de estoque |
 
-As datas indicam os encontros em que os assuntos foram registrados. Não correspondem automaticamente à data de criação ou ativação de cada propriedade, pipeline ou automação.
+Na reunião de 09/10/2026, foram apresentados quatro pipelines principais relacionados à operação comercial e financeira, além de dois pipelines adicionais de estoque.
 
-## 13. Situação das funcionalidades documentadas
+### 11.2 Procedimentos
+
+O pipeline Procedimentos foi destinado a registrar procedimentos que não fossem classificados como protocolos recorrentes.
+
+Na configuração apresentada em julho, foram discutidas etapas ou situações como Novo, Procedimento realizado e Não realizado. Também foi diferenciada a situação do procedimento da situação do pagamento: um procedimento poderia ter sido realizado mesmo que o pagamento ainda não tivesse sido recebido.
+
+A orientação era registrar o resultado real do atendimento e utilizar as propriedades de pagamento separadamente.
+
+### 11.3 Protocolos
+
+O pipeline Protocolos foi destinado a tratamentos organizados em várias sessões ou em uma sequência recorrente de atendimentos.
+
+A equipe recebeu orientação para diferenciar procedimentos avulsos de protocolos e revisar negócios históricos que estivessem no pipeline incorreto. A movimentação de um negócio entre pipelines exigia conferência da etapa, pois a alteração podia posicionar o registro como Novo.
+
+As sessões realizadas, sessões restantes e situação do tratamento eram utilizadas para acompanhar a evolução do protocolo. A conclusão automática dependia das condições demonstradas no workflow.
+
+### 11.4 Contas a pagar
+
+O pipeline Contas a pagar foi apresentado para organizar faturas, despesas e obrigações financeiras relacionadas a fornecedores.
+
+Na configuração financeira demonstrada em julho, foram apresentadas situações como Fatura em aberto, Vencida, Paga e Cancelado. Também foram discutidos campos relacionados a fornecedor, categoria, valor, vencimento, pagamento e observações.
+
+Em outubro, foi apresentado um workflow para marcar faturas como vencidas quando a data de vencimento fosse ultrapassada. Os critérios técnicos completos devem ser consultados na configuração atual.
+
+### 11.5 Contas a receber
+
+O pipeline Contas a receber foi apresentado para acompanhar valores e parcelas que a clínica esperava receber, incluindo repasses relacionados a pagamentos parcelados.
+
+Foi demonstrado o cadastro de parcelas como negócios associados ao paciente e ao procedimento ou protocolo de origem. Entre as informações apresentadas estavam valor da parcela, número da parcela, forma de pagamento, conta de destino, data prevista e data efetiva do recebimento.
+
+Em 09/10/2026, foram apresentadas duas visualizações para acompanhar registros parcelados por período. A equipe informou que ainda começaria a utilizar regularmente a rotina de lançamentos.
+
+Também foi apresentado um workflow para liquidar pagamentos de vendas. A reunião não detalha todos os filtros e ações técnicas desse fluxo, que devem ser conferidos na conta.
+
+### 11.6 Pipelines adicionais de estoque
+
+Na reunião de 09/10/2026, foram demonstrados dois pipelines adicionais:
+- Entrada de estoque;
+- Saída de estoque.
+
+Essas estruturas eram utilizadas para registrar movimentações de produtos e concluir o lançamento correspondente. Elas devem ser documentadas separadamente dos quatro pipelines principais, pois pertencem ao processo de controle de estoque.
+
+Os detalhes do controle de estoque estão em [10-controle-de-estoque.md](10-controle-de-estoque.md) e na documentação de estoque disponível no repositório.
+
+## 12. Automações relacionadas ao CRM e aos processos comerciais
+
+As reuniões demonstraram workflows associados a contatos, consultas, procedimentos, protocolos e processos financeiros.
+
+Entre os comportamentos apresentados estavam:
+- criação de contato a partir do formulário ou chatbot;
+- preenchimento automático da origem correspondente e da fase Novo contato;
+- envio de lembrete de consulta um dia antes, quando os dados necessários estivessem preenchidos;
+- atualização para Confirmado após o clique no botão de confirmação;
+- envio de mensagem após a equipe atualizar o status para Reagendado;
+- envio de mensagem após a equipe registrar Faltou;
+- atualização do status da consulta para Realizado após o fechamento do negócio de procedimento, conforme a regra demonstrada;
+- atualização automática da data da última consulta e da data de retorno;
+- envio de pesquisa de satisfação e mensagem posterior;
+- mensagem de conclusão de protocolo quando o tratamento estivesse Finalizado e as sessões restantes fossem zero;
+- identificação de faturas vencidas e atualização de pagamentos em workflows financeiros.
+
+Parte importante do processo dependia da equipe: atribuir o proprietário, registrar data e horário, confirmar respostas recebidas por texto, atualizar faltas e cancelamentos, concluir procedimentos e preencher dados financeiros corretamente.
+
+A criação automática de todos os negócios de parcelas de uma venda parcelada foi discutida em 09/10/2026, mas permaneceu sujeita a testes e limitações de licença, especialmente para parcelamentos maiores.
+
+## 13. Criação de negócios e tarefas: limites comprovados
+
+Nas reuniões de julho, a rotina apresentada para criar o negócio de procedimento era filtrar contatos com consulta Agendada ou Confirmada, abrir o registro e criar manualmente o negócio no pipeline Procedimentos ou Protocolos.
+
+As gravações consultadas não comprovam que a criação de um negócio de procedimento ocorresse automaticamente a partir do simples agendamento de cada consulta.
+
+Também não foi encontrada comprovação suficiente de um workflow que criasse uma tarefa padrão de acompanhamento para todo novo lead, com título, tipo, prazo, horário, responsável e prioridade definidos.
+
+Esses itens devem ser conferidos diretamente nos workflows e no histórico de execução do HubSpot antes de serem descritos como funcionalidades implantadas.
+
+## 14. Visualizações, relatórios e acompanhamento
+
+As reuniões apresentaram listas, filtros e visualizações para localizar contatos, empresas e negócios conforme suas propriedades.
+
+No processo financeiro, foram demonstradas visualizações de parcelas por dia ou período do mês, além de relatórios relacionados a contas a pagar, contas a receber, valores e movimentações.
+
+Na reunião de 09/10/2026, foram apresentados relatórios financeiros e identificada a necessidade de conferir dados e associações que não apareciam como esperado em uma das visualizações. O treinamento comprova que os relatórios foram apresentados, mas não valida integralmente a consistência de todos os indicadores.
+
+O inventário de relatórios e painéis será consolidado em [12-relatorios-e-indicadores.md](12-relatorios-e-indicadores.md).
+
+## 15. Qualidade dos dados, permissões e governança
+
+A implementação incluiu revisão da base importada, utilização de planilha de referência e orientação para conferir dados cadastrais, duplicidades e classificação dos contatos.
+
+Na reunião de 26/06/2026, foram mencionados registros sem e-mail e telefones repetidos. A orientação foi comparar os dados da planilha com o CRM e realizar as atualizações diretamente no HubSpot, pois a planilha não sincronizava automaticamente as alterações.
+
+Em 20/07/2026, foram apresentadas permissões por objeto, incluindo contatos, empresas e negócios. A reunião discutiu os riscos de exclusões e mesclagens incorretas por usuários com permissões amplas e recomendou adequar os acessos às responsabilidades de cada função.
+
+As gravações registram a discussão e a planilha de apoio à avaliação de permissões, mas não comprovam que todas as permissões tenham sido definitivamente aprovadas e aplicadas. A configuração atual deve ser conferida na conta.
+
+## 16. Situação documentada das funcionalidades
 
 | Item | Evidência disponível | Situação que pode ser afirmada |
 |---|---|---|
-| Classificação de contatos | Treinamento de 05/08/2026 | Propriedades e critérios apresentados e orientados à equipe |
-| Origem e indicação | Treinamento de 05/08/2026 | Campos e forma de utilização demonstrados |
-| Ciclo de vida e status do lead | Treinamento de 05/08/2026 | Diferença e etapas apresentadas; critérios de inatividade dependem da rotina da clínica |
-| Procedimentos de interesse e sessões | Treinamento de 05/08/2026 | Campos e utilização demonstrados; limitação de associação entre procedimento, profissional e horário identificada |
-| Preferências de comunicação | Treinamento de 05/08/2026 | Consulta e atualização das preferências demonstradas |
+| Contatos, empresas e negócios | Reuniões de maio a outubro | Estruturas apresentadas e utilizadas nas demonstrações |
+| Tipo de contato, origem e ciclo de vida | Validações de julho | Propriedades e critérios apresentados à equipe |
+| Status do lead | Validações de julho e treinamentos de agosto | Jornada comercial explicada e treinada |
+| Proprietário do contato | Treinamento de 16/06/2026 | Atribuição demonstrada; regra atual deve ser conferida |
+| Empresas e enriquecimento de dados | Reunião de 20/07/2026 | Associação e enriquecimento apresentados, com orientação de revisão humana |
 | Caixa de entrada e histórico de WhatsApp | Treinamentos de junho e agosto | Recursos apresentados e orientados à equipe |
-| Quatro pipelines de negócios | Treinamento de 09/10/2026 | Estruturas apresentadas e descritas à equipe |
-| Visualizações de parcelamentos | Treinamento de 09/10/2026 | Duas visualizações apresentadas; uso contínuo ainda não confirmado naquele encontro |
-| Workflows de processos comerciais | Treinamento de 09/10/2026 | Exemplos apresentados; inventário e testes individuais precisam ser complementados |
-| Automação de criação de parcelas | Treinamento de 09/10/2026 | Alternativa discutida; validação para maiores quantidades de parcelas pendente |
-| Relatórios financeiros | Treinamento de 09/10/2026 | Relatórios apresentados; inconsistência de exibição observada e conferência necessária |
+| Preferências de comunicação | Treinamento de 05/08/2026 | Consulta e atualização demonstradas |
+| Quatro pipelines principais | Treinamento de 09/10/2026 | Estruturas apresentadas |
+| Pipelines adicionais de estoque | Treinamento de 09/10/2026 | Entrada e Saída demonstrados separadamente |
+| Visualizações de parcelas | Treinamento de 09/10/2026 | Duas visualizações apresentadas; uso contínuo não confirmado naquele encontro |
+| Automações comerciais e financeiras | Reuniões de maio, julho, agosto e outubro | Comportamentos apresentados; status atual e histórico de execução devem ser verificados |
+| Criação automática de todas as parcelas | Discussão de 09/10/2026 | Testes e limitações relatados; conclusão posterior não comprovada |
+| Criação automática de negócio para cada consulta | Não comprovada nas gravações consultadas | Validar workflows atuais |
+| Tarefa automática para todo novo lead | Não comprovada nas gravações consultadas | Validar workflows e tarefas atuais |
+| Permissões de usuários | Reunião de 20/07/2026 | Matriz discutida; aprovação final a confirmar |
 
-## 14. Privacidade e proteção das informações
+As situações acima descrevem as evidências consultadas. Não significam necessariamente que as pendências históricas continuem abertas atualmente.
 
-O CRM apresentado contém dados pessoais e informações relacionadas ao atendimento da clínica. Por isso, o repositório público não deve reproduzir:
+## 17. Privacidade e proteção das informações
+
+O CRM contém dados pessoais e informações relacionadas ao atendimento da clínica. Por isso, o repositório público não deve reproduzir:
 - nomes, telefones, e-mails ou documentos de pacientes;
-- dados clínicos, históricos de atendimento ou informações sobre tratamentos vinculadas a pessoas identificáveis;
+- dados clínicos, histórico de atendimento ou informações sobre tratamentos vinculadas a pessoas identificáveis;
 - valores financeiros, parcelas ou informações de pagamento individualizadas;
-- credenciais, links administrativos ou dados de acesso.
+- conversas privadas ou mensagens de pacientes;
+- credenciais, tokens ou links administrativos.
 
-As capturas destinadas ao GitHub deverão utilizar registros fictícios/de teste ou ocultar completamente as informações identificáveis. Os exemplos reais utilizados durante as reuniões não devem ser copiados para a documentação pública.
+As capturas destinadas ao GitHub deverão utilizar registros fictícios ou de teste ou ocultar completamente as informações identificáveis. Os exemplos reais utilizados nas reuniões não devem ser copiados para a documentação pública.
 
-## 15. Evidências relacionadas
+## 18. Evidências relacionadas
 
-As evidências de CRM e processos comerciais deverão ser organizadas em `evidencias/03-crm-e-vendas/`, com capturas autorizadas de:
+As evidências de CRM e processos comerciais deverão ser organizadas em evidencias/03-crm-e-vendas/, com capturas autorizadas de:
 - propriedades e classificações de contatos;
 - origem e indicação;
 - ciclo de vida e status do lead;
 - visualizações do CRM;
+- associação entre contatos e empresas;
 - pipelines e etapas;
-- associações entre contatos e negócios;
 - visualizações de parcelamentos;
 - workflows relacionados aos processos comerciais.
 
 Registros utilizados na elaboração deste documento:
-- **16/06/2026:** treinamento de fluxo de atendimento e CRM;
-- **18/06/2026:** treinamento sobre CRM e WhatsApp;
-- **05/08/2026:** “[Treinamento] Dra Luiza Lopes & Hal Company”;
-- **06/08/2026:** “[Treinamento] Dra Luiza Lopes & Hal Company”;
-- **09/10/2026:** “[Treinamento Receitas Médicas] Dra Luiza & Hal Company”.
+- **13/05/2026:** implementação HubSpot, listas e organização de contatos;
+- **16/06/2026:** treinamento de fluxo de atendimento, formulário, criação de contato e atribuição de proprietário;
+- **16/07/2026:** configuração e validação de produtos, procedimentos, protocolos e processos financeiros;
+- **20/07/2026:** validação de tipo de contato, ciclo de vida, status do lead, empresas e permissões;
+- **28/07/2026:** validação de propriedades e informações associadas;
+- **05/08/2026 e 06/08/2026:** treinamentos de CRM, atendimento, consultas e acompanhamento;
+- **09/10/2026:** treinamento de pipelines, workflows financeiros e processos relacionados.
 
-As gravações completas permanecem no ambiente autorizado. O GitHub deverá conter somente capturas aprovadas e anonimizadas.
+As gravações completas permanecem no ambiente autorizado de Teams/SharePoint. O GitHub deverá conter somente capturas aprovadas e anonimizadas.
 
-## 16. Síntese
+## 19. Documentação técnica relacionada
 
-Os registros do projeto mostram a utilização do CRM para organizar contatos, registrar origem e indicação, diferenciar leads e pacientes, acompanhar etapas de relacionamento e reunir informações associadas ao atendimento. Também foram demonstrados recursos de comunicação, histórico de interações e acompanhamento dos contatos.
+| Arquivo | Conteúdo |
+|---|---|
+| [solucoes/sales-hub-starter/README.md](../solucoes/sales-hub-starter/README.md) | Visão geral da utilização do Sales Hub Starter |
+| [crm-e-contatos.md](../solucoes/sales-hub-starter/crm-e-contatos.md) | Contatos, empresas, propriedades, associações e governança |
+| [pipelines.md](../solucoes/sales-hub-starter/pipelines.md) | Procedimentos, protocolos, contas a pagar, contas a receber e estoque |
+| [processos-comerciais.md](../solucoes/sales-hub-starter/processos-comerciais.md) | Jornada de atendimento, consultas e conversão |
+| [acompanhamento-de-leads.md](../solucoes/sales-hub-starter/acompanhamento-de-leads.md) | Proprietário, acompanhamento, retorno e tarefas |
+| [automacoes.md](../solucoes/sales-hub-starter/automacoes.md) | Workflows de CRM, atendimento e processos financeiros |
 
-Na reunião de 09/10/2026 foram apresentados quatro pipelines de negócios — procedimentos, protocolos, contas a pagar e contas a receber — além de visualizações para parcelamentos, associações entre registros e workflows relacionados aos processos comerciais. A reunião também registrou limitações e pontos ainda sujeitos a teste, especialmente a criação automática de parcelas em cenários com maior quantidade de pagamentos.
+A relação com marketing, listas e campanhas está em [07-marketing-digital.md](07-marketing-digital.md). O inventário geral de automações está em [09-automacoes-e-workflows.md](09-automacoes-e-workflows.md).
 
-A documentação diferencia as estruturas apresentadas das rotinas cuja utilização ou validação ainda precisa ser confirmada. Os detalhes técnicos serão complementados nos arquivos próprios de soluções, automações e processos, sempre com proteção dos dados pessoais e financeiros da clínica.
+## 20. Síntese
+
+O CRM foi utilizado para centralizar contatos, empresas e negócios e apoiar o acompanhamento comercial da Clínica Dra. Luiza Lopes. As reuniões demonstraram a padronização de tipo de contato, origem, fase do ciclo de vida e status do lead, além da atribuição de proprietário, registro de consultas, histórico de interações e associação entre pessoas, empresas e negócios.
+
+A jornada comercial foi apresentada desde a entrada do contato até a tentativa de comunicação, atendimento, agendamento e conversão em paciente. O processo exigia atualização contínua pela equipe, especialmente para registrar dados, confirmar consultas, reagendar, registrar faltas e atualizar o resultado do procedimento.
+
+Em outubro de 2026, foram apresentados quatro pipelines principais: Procedimentos, Protocolos, Contas a pagar e Contas a receber. Também foram apresentados dois pipelines adicionais para movimentação de estoque, Entrada e Saída. As estruturas permitiam organizar procedimentos, tratamentos por sessões e processos financeiros, mas dependiam de dados corretamente preenchidos e de validação das regras operacionais.
+
+As reuniões demonstraram automações relacionadas a consultas, procedimentos, protocolos e processos financeiros. Entretanto, a criação automática de todas as parcelas ainda estava em avaliação, e não há comprovação suficiente de uma tarefa padrão criada automaticamente para todo novo lead ou de um negócio criado automaticamente para cada consulta.
+
+Este documento consolida as atividades conforme as evidências disponíveis, sem presumir que demonstrações correspondam a configurações definitivas ou que todos os processos permaneçam inalterados atualmente.
