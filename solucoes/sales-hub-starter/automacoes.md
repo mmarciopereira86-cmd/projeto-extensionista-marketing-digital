@@ -236,15 +236,13 @@ A reunião de 09/10/2026 identificou um erro no endereço do link de avaliação
 
 As gravações apresentaram uma mensagem de acompanhamento posterior ao atendimento.
 
-Na reunião de 28/07/2026, foi explicado que o fluxo estava configurado para enviar a mensagem **dois dias após** o status da consulta ser atualizado para Realizado.
+Em um dos registros de treinamento posteriores, foi apresentado o envio da mensagem **dois dias após** o status da consulta ser atualizado para Realizado. A gravação também registrou uma situação em que o procedimento havia ocorrido antes, mas a equipe só atualizou o status depois; nesse caso, o workflow da pesquisa e o workflow de pós-consulta foram iniciados muito próximos, resultando em mensagens enviadas juntas.
 
-A gravação também registrou uma situação em que o procedimento havia ocorrido antes, mas a equipe só atualizou o status dois dias depois. Nesse caso, o workflow da pesquisa e o workflow de pós-consulta foram iniciados muito próximos, resultando em mensagens enviadas juntas.
+Na reunião de 25/05/2026, havia sido mencionada uma mensagem de acompanhamento no dia seguinte. Como as fontes apresentam prazos diferentes — um dia e dois dias —, a configuração atual deve ser conferida antes de registrar um prazo definitivo. A referência ao prazo de dois dias é tratada aqui como registro histórico, sem presumir que esse seja o atraso atualmente publicado.
 
-A orientação foi concluir o registro do procedimento no dia em que o atendimento fosse realizado, para que os atrasos fossem contados a partir do momento correto.
+A orientação operacional foi concluir o registro do procedimento no dia em que o atendimento fosse realizado, para que os atrasos fossem contados a partir do momento correto.
 
-Na reunião de 25/05/2026, havia sido mencionada uma mensagem de acompanhamento no dia seguinte. Como os registros apresentam prazos diferentes, a configuração atual deve ser conferida antes de registrar um prazo definitivo.
-
-**Situação documentada:** envio de pós-consulta demonstrado; prazo relatado como um dia em maio e dois dias em julho. A gravação de julho identificou risco de envio simultâneo quando a atualização do status era atrasada.
+**Situação documentada:** envio de pós-consulta demonstrado; prazo histórico divergente entre um dia e dois dias. A configuração vigente e o risco de envio simultâneo quando a atualização do status é atrasada precisam ser testados.
 
 ## 15. Conclusão automática de protocolo
 
