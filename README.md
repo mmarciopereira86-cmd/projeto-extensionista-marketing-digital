@@ -59,7 +59,7 @@ O responsável pelo projeto informou a existência de 13 painéis. O [inventári
 
 A pasta [evidencias/](evidencias/README.md) contém a estrutura preparada para organizar capturas autorizadas e anonimizadas, além de um registro resumido de reuniões. Na revisão atual, os diretórios de evidências contêm instruções em arquivos README, mas ainda não há arquivos de captura de tela ou imagens anexados. As gravações completas permanecem no ambiente autorizado de Teams/SharePoint.
 
-A pasta [diagramas/](diagramas/README.md) está reservada para diagramas de arquitetura e fluxos. Nenhum diagrama final foi incorporado nesta versão do repositório.
+A pasta [diagramas/](diagramas/README.md) reúne quatro diagramas funcionais: visão geral das soluções, captação de contatos, consulta e acompanhamento e conclusão de protocolos. Os diagramas distinguem etapas automáticas demonstradas e ações manuais, e registram os pontos que ainda dependem de validação.
 
 ## Situação atual e itens a completar
 
@@ -70,7 +70,7 @@ A pasta [diagramas/](diagramas/README.md) está reservada para diagramas de arqu
 | Site institucional | Publicação confirmada; URL e data exata a registrar |
 | 13 painéis | Quantidade informada; nomes, relatórios e filtros a conferir |
 | Evidências visuais | Pastas preparadas; capturas anonimizadas ainda a inserir |
-| Diagramas | Pasta preparada; arquivos finais ainda não inseridos |
+| Diagramas | Quatro diagramas funcionais publicados; validação das configurações atuais permanece necessária |
 | Processos operacionais | Arquivos descritivos consolidados; validação de uso contínuo depende da clínica |
 
 ## Princípios de documentação
