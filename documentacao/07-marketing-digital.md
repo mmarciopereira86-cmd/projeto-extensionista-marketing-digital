@@ -306,7 +306,7 @@ Foi discutida a necessidade de permitir que um atendente assumisse a conversa e 
 
 O agente de IA é registrado como recurso apresentado em fase de testes em 26/06/2026. Não há comprovação suficiente, nesse registro, de implantação final, estabilidade ou operação contínua.
 
-O chatbot de captação do site e as automações de consultas são descritos nos documentos de Content Starter e de processos/CRM, pois não devem ser confundidos com esse agente de IA experimental.
+O chatbot de captação do site e as automações de consultas são descritos nos documentos de Content Starter e dos processos de CRM, pois não devem ser confundidos com esse agente de IA experimental.
 
 ## 9. Automações e relação com o CRM
 
@@ -388,7 +388,7 @@ Como as atividades envolvem contatos e pacientes da clínica, a documentação p
 
 ## 14. Evidências relacionadas
 
-As evidências de marketing deverão ser organizadas em evidencias/02-marketing-hub-pro/, com subpastas próprias para:
+As evidências de marketing deverão ser organizadas em evidencias/02-marketing/, com subpastas próprias para:
 - segmentação;
 - campanhas e e-mails;
 - Lead Scoring;
