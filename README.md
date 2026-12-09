@@ -1,43 +1,86 @@
 # Projeto Extensionista — Transformação Digital na Clínica Dra. Luiza Lopes
 
-Este repositório reúne a documentação acadêmica e técnica do projeto extensionista desenvolvido remotamente para a Clínica Dra. Luiza Lopes.
+Este repositório reúne a documentação acadêmica e técnica do projeto extensionista desenvolvido remotamente para a Clínica Dra. Luiza Lopes, no âmbito do curso Superior de Tecnologia em Gestão da Tecnologia da Informação — Atividades Extensionistas II.
 
-## Escopo documentado
+## Escopo e soluções utilizadas
 
-O projeto envolveu o desenvolvimento e a publicação do site institucional no **HubSpot Content Starter**, além da utilização do **HubSpot Marketing Hub Pro** em atividades de marketing e do **HubSpot Sales Hub Starter** em CRM e processos comerciais.
+O projeto envolveu três soluções HubSpot, com finalidades distintas:
 
-Também são documentadas atividades de treinamento, demonstração, acompanhamento e validação relacionadas aos processos da clínica. Cada entrega será descrita conforme os registros e evidências disponíveis.
+| Solução | Utilização documentada |
+|---|---|
+| HubSpot Content Starter | Desenvolvimento e publicação do site institucional |
+| HubSpot Marketing Hub Pro | Atividades de marketing, campanhas, segmentação e comunicação |
+| HubSpot Sales Hub Starter | CRM, contatos, negócios e processos comerciais |
 
-## Estrutura do repositório
+Também foram documentadas atividades relacionadas a controle de estoque, contas a pagar, contas a receber, procedimentos, protocolos, treinamentos e relatórios. Quando a evidência não identifica a ferramenta ou o módulo com segurança, o processo é descrito sem atribuição presumida.
 
-- `documentacao/`: apresentação, objetivos, metodologia, cronologia e resultados.
-- `solucoes/`: documentação das três soluções HubSpot utilizadas.
-- `processos/`: processos operacionais discutidos ou trabalhados.
-- `indicadores/`: inventário e documentação dos painéis e relatórios.
-- `evidencias/`: capturas de tela e registros organizados por assunto.
-- `diagramas/`: diagramas de arquitetura e fluxos.
-- `referencias/`: links, glossário e fontes de consulta.
+O site institucional foi confirmado como publicado e no ar pelo responsável pelo projeto. A URL pública e a data exata da publicação ainda precisam ser registradas.
+
+## Documentação acadêmica
+
+| Arquivo | Conteúdo |
+|---|---|
+| [01 — Apresentação do projeto](documentacao/01-apresentacao-do-projeto.md) | Identificação, contexto, instituição parceira e delimitação |
+| [02 — Objetivos e escopo](documentacao/02-objetivos-e-escopo.md) | Objetivo geral, objetivos específicos e limites |
+| [03 — Metodologia de execução](documentacao/03-metodologia-de-execucao.md) | Método remoto, etapas e forma de acompanhamento |
+| [04 — Ferramentas e plataformas](documentacao/04-ferramentas-e-plataformas.md) | Soluções HubSpot e ferramentas de apoio |
+| [05 — Implantação HubSpot](documentacao/05-implantacao-hubspot.md) | Implantação e relação entre as frentes |
+| [06 — Site institucional](documentacao/06-site-institucional.md) | Páginas, conteúdo, formulários, editor e publicação |
+| [07 — Marketing digital](documentacao/07-marketing-digital.md) | Segmentação, campanhas, WhatsApp, redes sociais e Lead Scoring |
+| [08 — CRM e processos comerciais](documentacao/08-crm-e-processos-comerciais.md) | Contatos, empresas, jornada, pipelines e processos |
+| [09 — Automações e workflows](documentacao/09-automacoes-e-workflows.md) | Inventário geral de automações e pontos pendentes |
+| [10 — Controle de estoque](documentacao/10-controle-de-estoque.md) | Produtos, entradas, saídas, lotes, validade e saldo |
+| [11 — Controle financeiro](documentacao/11-controle-financeiro.md) | Contas a pagar, contas a receber e parcelamentos |
+| [12 — Relatórios e indicadores](documentacao/12-relatorios-e-indicadores.md) | Painéis, relatórios, métricas e validações |
+| [13 — Treinamentos e capacitação](documentacao/13-treinamentos-e-capacitacao.md) | Reuniões, treinamentos e práticas acompanhadas |
+| [14 — Validação e resultados](documentacao/14-validacao-e-resultados.md) | Entregas, testes, resultados observados e limitações |
+| [15 — Cronologia das atividades](documentacao/15-cronologia-das-atividades.md) | Linha do tempo de maio a novembro de 2026 |
+| [16 — Considerações finais](documentacao/16-consideracoes-finais.md) | Contribuições, aprendizados e conclusão |
+
+## Documentação técnica por solução
+
+- [Content Starter](solucoes/content-starter/README.md): estrutura do site, páginas, formulários, manutenção, SEO e publicação.
+- [Marketing Hub Pro](solucoes/marketing-hub-pro/README.md): segmentação, campanhas de e-mail, Lead Scoring, automações e indicadores.
+- [Sales Hub Starter](solucoes/sales-hub-starter/README.md): CRM, contatos, pipelines, processos comerciais e automações.
+
+## Processos operacionais
+
+- [Procedimentos](processos/procedimentos.md)
+- [Contas a pagar](processos/contas-a-pagar.md)
+- [Contas a receber](processos/contas-a-receber.md)
+- [Controle de estoque](processos/controle-de-estoque.md)
+- [Receitas médicas — registros e limites](processos/receitas-medicas.md)
+
+## Indicadores e painéis
+
+O responsável pelo projeto informou a existência de 13 painéis. Os arquivos [painel-01.md a painel-13.md](indicadores/README.md) são fichas de inventário ainda pendentes de conferência individual na plataforma. A quantidade informada não deve ser confundida com uma lista de 13 painéis já identificados e validados.
+
+## Evidências e diagramas
+
+A pasta [evidencias/](evidencias/README.md) contém a estrutura preparada para organizar capturas autorizadas e anonimizadas, além de um registro resumido de reuniões. Na revisão atual, os diretórios de evidências contêm instruções em arquivos README, mas ainda não há arquivos de captura de tela ou imagens anexados. As gravações completas permanecem no ambiente autorizado de Teams/SharePoint.
+
+A pasta [diagramas/](diagramas/README.md) está reservada para diagramas de arquitetura e fluxos. Nenhum diagrama final foi incorporado nesta versão do repositório.
+
+## Situação atual e itens a completar
+
+| Item | Situação |
+|---|---|
+| 16 documentos acadêmicos | Publicados |
+| Documentação técnica das três soluções | Estruturada no repositório |
+| Site institucional | Publicação confirmada; URL e data exata a registrar |
+| 13 painéis | Quantidade informada; nomes, relatórios e filtros a conferir |
+| Evidências visuais | Pastas preparadas; capturas anonimizadas ainda a inserir |
+| Diagramas | Pasta preparada; arquivos finais ainda não inseridos |
+| Processos operacionais | Arquivos descritivos consolidados; validação de uso contínuo depende da clínica |
 
 ## Princípios de documentação
 
-1. Diferenciar configuração, demonstração, treinamento, validação e pendência.
+1. Diferenciar configuração, demonstração, treinamento, teste, validação e pendência.
 2. Não atribuir funcionalidades a uma ferramenta sem evidência.
-3. Não presumir resultados ou impactos sem dados de validação.
-4. Preservar a cronologia das atividades e registrar datas somente quando comprovadas.
-5. Anonimizar dados pessoais, clínicos, financeiros e de contato antes de publicar evidências.
+3. Não presumir resultados ou impactos sem dados comparativos.
+4. Preservar a cronologia e registrar datas somente quando comprovadas.
+5. Identificar quantitativos como históricos quando forem extraídos de telas de reuniões.
+6. Anonimizar dados pessoais, clínicos, financeiros e de contato antes de publicar evidências.
+7. Manter as gravações completas e materiais confidenciais no ambiente autorizado.
 
-## Situação
-
-A estrutura documental está sendo organizada. Os documentos serão preenchidos progressivamente a partir das gravações, transcrições, capturas e demais registros disponíveis.
-
-## Soluções utilizadas
-
-| Solução | Utilização no projeto |
-|---|---|
-| HubSpot Content Starter | Desenvolvimento e publicação do site institucional |
-| HubSpot Marketing Hub Pro | Atividades de marketing, campanhas, segmentação e automações |
-| HubSpot Sales Hub Starter | CRM e processos comerciais |
-
-## Observação sobre evidências
-
-A existência de um arquivo ou pasta neste repositório não representa, por si só, comprovação de que uma atividade foi concluída. As evidências correspondentes serão vinculadas aos documentos após conferência.
+A existência de um arquivo ou pasta neste repositório não representa, por si só, comprovação de que uma atividade foi concluída. Cada afirmação deve ser interpretada conforme sua evidência e sua situação documentada.
