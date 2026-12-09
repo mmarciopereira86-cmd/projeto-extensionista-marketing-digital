@@ -145,7 +145,7 @@ Também foi apresentada a associação de pessoas à empresa correspondente, com
 
 O enriquecimento de dados foi demonstrado em um registro empresarial de exemplo. A ferramenta atualizou diversas propriedades automaticamente, mas o responsável pelo projeto orientou conferir uma a uma as informações sugeridas antes de utilizá-las.
 
-A reunião também registrou que nem todos os contatos com domínio empresarial deveriam gerar automaticamente uma empresa. A configuração de criação automática foi desativada para evitar registros empresariais desnecessários.
+A reunião também registrou que nem todos os contatos com domínio empresarial deveriam gerar automaticamente uma empresa. Na configuração apresentada durante a reunião de 20/07/2026, a criação automática de empresas a partir do domínio do e-mail foi desativada para evitar registros desnecessários. Essa informação descreve a configuração discutida naquela data; o estado atual da opção deve ser conferido no ambiente.
 
 ## 9. Usuários e permissões
 
@@ -181,8 +181,9 @@ A reunião registra uma planilha de apoio à validação das permissões, mas n�
 | processos-comerciais.md | Fluxo de atendimento, classificação e conversão de leads |
 | acompanhamento-de-leads.md | Rotina de acompanhamento, tarefas, responsáveis e atualização de status |
 | automacoes.md | Automações associadas ao CRM e aos processos comerciais, quando confirmadas |
+| validacoes-pendentes.md | Checklist técnico para validar formulários, propriedades, pipelines, workflows, permissões e dados atuais |
 
-A documentação geral do CRM e dos processos comerciais também está em documentacao/08-crm-e-processos-comerciais.md. O inventário consolidado de automações está em documentacao/09-automacoes-e-workflows.md.
+A documentação geral do CRM e dos processos comerciais também está em documentacao/08-crm-e-processos-comerciais.md. O inventário consolidado de automações está em documentacao/09-automacoes-e-workflows.md. As verificações que ainda dependem de acesso à conta estão reunidas em [validacoes-pendentes.md](validacoes-pendentes.md).
 
 ## 12. Evidências de referência
 
