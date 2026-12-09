@@ -4,9 +4,9 @@ Esta pasta organiza os registros que podem comprovar as atividades realizadas no
 
 ## Situação verificada em 8 de dezembro de 2026
 
-A árvore atual do repositório contém arquivos Markdown de orientação e o índice resumido de reuniões. **Ainda não foram anexadas capturas de tela, imagens, PDFs ou vídeos de evidência nesta pasta.**
+A árvore atual do repositório contém arquivos Markdown de orientação e o índice resumido de reuniões. **Ainda não foram anexados arquivos de captura de tela, imagens, PDFs ou vídeos diretamente nesta pasta.** Foi, porém, registrado um link externo para o vídeo de evidência do projeto, hospedado no OneDrive.
 
-As gravações e transcrições consultadas permanecem nos ambientes autorizados de Microsoft Teams e SharePoint. Elas foram utilizadas para elaborar a documentação, mas não estão publicadas aqui.
+As gravações completas e transcrições consultadas permanecem nos ambientes autorizados de Microsoft Teams e SharePoint. Elas foram utilizadas para elaborar a documentação, mas não estão publicadas aqui.
 
 O arquivo [Inventário e controle de evidências](inventario-de-evidencias.md) detalha:
 - registros documentais existentes;
@@ -15,6 +15,12 @@ O arquivo [Inventário e controle de evidências](inventario-de-evidencias.md) d
 - prioridade de coleta;
 - padrão de nome e legenda;
 - cuidados de anonimização.
+
+## Vídeo de evidência do projeto
+
+[Assistir ao vídeo de evidência do projeto no OneDrive](https://1drv.ms/v/c/fb652a2cbdd8c22a/IQCO-pSkdXgRTIQLKwWA6RoyAXHAy2yUtyrKQdIexRN7lFI?e=uA3Cs8)
+
+O vídeo é acessado por link externo e não está armazenado no GitHub. A disponibilidade depende das permissões de compartilhamento definidas no OneDrive. Antes da entrega acadêmica, confira o acesso em uma janela sem sessão iniciada e confirme que o compartilhamento está autorizado.
 
 ## Organização
 
