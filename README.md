@@ -53,7 +53,7 @@ O site institucional foi confirmado como publicado e no ar pelo responsável pel
 
 ## Indicadores e painéis
 
-O responsável pelo projeto informou a existência de 13 painéis. O [inventário e as fichas individuais](indicadores/README.md) descrevem os arquivos painel-01.md a painel-13.md, ainda pendentes de conferência individual na plataforma. A quantidade informada não deve ser confundida com uma lista de 13 painéis já identificados e validados.
+O responsável pelo projeto informou a existência de 13 painéis. O [inventário e as 13 fichas preliminares](indicadores/README.md) consolidam os nomes, métricas e limitações identificados nas reuniões, distinguindo painéis explicitamente nomeados de áreas e grupos de relatórios que ainda precisam ser reconciliados com a lista real do HubSpot. A quantidade informada não deve ser confundida com 13 painéis já identificados e validados.
 
 ## Evidências e diagramas
 
@@ -68,7 +68,7 @@ A pasta [diagramas/](diagramas/README.md) reúne quatro diagramas funcionais: vi
 | 16 documentos acadêmicos | Publicados |
 | Documentação técnica das três soluções | Estruturada no repositório |
 | Site institucional | Publicação confirmada; URL e data exata a registrar |
-| 13 painéis | Quantidade informada; nomes, relatórios e filtros a conferir |
+| 13 painéis | Quantidade informada; inventário preliminar preenchido; conciliação dos 13 nomes, relatórios e filtros ainda necessária |
 | Evidências visuais | Inventário e orientações publicados; capturas autorizadas e anonimizadas ainda a inserir |
 | Diagramas | Quatro diagramas funcionais publicados; validação das configurações atuais permanece necessária |
 | Processos operacionais | Arquivos descritivos consolidados; validação de uso contínuo depende da clínica |
