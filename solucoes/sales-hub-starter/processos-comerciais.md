@@ -167,7 +167,7 @@ A equipe deve registrar o motivo quando essa informação estiver disponível e 
 O treinamento de 05/08/2026 explicou que o status Faltou deveria ser utilizado quando o paciente não comparecesse e não apresentasse uma justificativa ou solicitação de reagendamento antes da consulta.
 
 O procedimento demonstrado foi:
-1. aguardar aproximadamente 30 minutos após o horário previsto;
+1. aguardar a janela de tolerância mencionada no treinamento, aproximadamente 15 a 30 minutos após o horário previsto;
 2. confirmar que o paciente não compareceu;
 3. atualizar manualmente o status de Confirmado para Faltou;
 4. permitir que o fluxo envie uma mensagem solicitando o reagendamento.
