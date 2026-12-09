@@ -278,7 +278,7 @@ A reunião de 16/07/2026 utilizou integrantes da equipe como exemplos práticos 
 | Lembrete | Envio um dia antes demonstrado | Conferir workflow e modelo publicados |
 | Confirmação | Botão atualiza status automaticamente; texto livre requer conferência manual | Testar botão e atualização atual |
 | Reagendamento | Mensagem automática imediata apresentada | Conferir workflow e rotina de lembrete adicional |
-| Falta | Atualização manual após aproximadamente 30 minutos e mensagem automática | Conferir atraso, gatilho e modelo atuais |
+| Falta | Atualização manual após janela aproximada de 15 a 30 minutos e mensagem automática | Conferir tolerância, gatilho e modelo atuais |
 | Criação do negócio | Orientação para registrar procedimento após agendamento/confirmação | Confirmar filtro atual utilizado pela equipe |
 | Procedimento realizado | Atualização da etapa e informações de pagamento demonstradas | Conferir valores atuais das propriedades e workflows |
 | Protocolo e sessões | Controle de sessões e conclusão apresentados | Conferir condições de finalização |
