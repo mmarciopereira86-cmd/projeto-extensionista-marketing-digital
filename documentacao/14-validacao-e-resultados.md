@@ -64,7 +64,7 @@ O treinamento de 06/11/2026 demonstra a orientação prática de uma integrante 
 **Classificação:** entrega confirmada pelo responsável; estrutura apresentada e avaliada pela clínica; treinamento prático documentado.
 
 **Limites e informações a completar:**
-- a URL pública ainda deve ser inserida no repositório;
+- a URL pública do site está registrada no repositório: [www.draluizalopes.com](https://www.draluizalopes.com/);
 - a data exata de publicação deve ser registrada;
 - em 06/11/2026, o site antigo ainda estava no ar e a troca de DNS para o novo site estava pendente;
 - a mesma reunião ainda mencionava a configuração final de meta description e uma checagem posterior;
@@ -529,3 +529,7 @@ Também foram identificados limites importantes: o chatbot não concluía o agen
 A baixa automática de parcelas já cadastradas e os workflows de vencimento e liquidação foram demonstrados como recursos existentes, mas sua operação atual deve ser confirmada no ambiente.
 
 O resultado mais claramente confirmado como entrega publicada é o site institucional. Para as demais frentes, os resultados são apresentados conforme sua classificação — demonstrados, testados, treinados, avaliados ou pendentes — sem atribuir ganhos de receita, conversão, produtividade ou satisfação que não estejam sustentados por dados comparativos.
+
+## 21. Vídeo de evidência do projeto
+
+O vídeo de evidência disponibilizado para a documentação do projeto está hospedado no OneDrive e pode ser acessado pelo link externo: [Assistir ao vídeo de evidência do projeto](https://1drv.ms/v/c/fb652a2cbdd8c22a/IQCO-pSkdXgRTIQLKwWA6RoyAXHAy2yUtyrKQdIexRN7lFI?e=uA3Cs8). O arquivo não está anexado ao GitHub; sua visualização depende das permissões de compartilhamento configuradas no OneDrive.
