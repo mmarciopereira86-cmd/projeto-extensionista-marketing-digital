@@ -2,14 +2,23 @@
 
 ## 1. Situação do repositório
 
-A inspeção da árvore do repositório em 8 de dezembro de 2026 identificou, dentro da pasta `evidencias/`, arquivos Markdown de orientação e o índice resumido de reuniões. **Não foram localizados arquivos de captura de tela, imagens, PDFs, vídeos ou outros anexos visuais de evidência nesta pasta.**
+A inspeção da árvore do repositório em 8 de dezembro de 2026 identificou, dentro da pasta `evidencias/`, arquivos Markdown de orientação e o índice resumido de reuniões. **Não foram localizados arquivos de captura de tela, imagens, PDFs ou vídeos anexados diretamente nesta pasta.** Foi acrescentada uma referência externa ao vídeo de evidência do projeto, hospedado no OneDrive e acessível pelo link registrado na seção 1.1.
 
-As gravações e transcrições completas foram consultadas nos ambientes de trabalho autorizados Microsoft Teams e SharePoint. A existência dessas gravações não significa que estejam anexadas ou publicadas no GitHub.
+As gravações e transcrições completas das reuniões foram consultadas nos ambientes de trabalho autorizados Microsoft Teams e SharePoint. A existência dessas gravações não significa que estejam anexadas ou publicadas no GitHub.
 
 Este inventário diferencia:
 - **Registro documental existente:** reunião, transcrição ou descrição técnica que já aparece na documentação do repositório.
 - **Evidência visual pendente:** captura autorizada que ainda precisa ser exportada, anonimizada e anexada.
 - **Validação posterior necessária:** teste que precisa ser repetido na configuração ou versão pública atual.
+
+## 1.1 Vídeo de evidência disponibilizado
+
+[Assistir ao vídeo de evidência do projeto no OneDrive](https://1drv.ms/v/c/fb652a2cbdd8c22a/IQCO-pSkdXgRTIQLKwWA6RoyAXHAy2yUtyrKQdIexRN7lFI?e=uA3Cs8)
+
+**Localização:** OneDrive (link externo).
+**Situação no GitHub:** somente o endereço foi registrado; o arquivo de vídeo não foi copiado para o repositório.
+**Acesso:** sujeito às permissões de compartilhamento configuradas no OneDrive.
+**Cuidados:** confirmar que o link abre para o público autorizado à avaliação acadêmica e que o vídeo não expõe dados pessoais, clínicos, financeiros ou credenciais.
 
 ## 2. Matriz de evidências
 
