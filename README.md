@@ -59,7 +59,7 @@ O responsável pelo projeto informou a existência de 13 painéis. O [inventári
 
 ## Evidências e diagramas
 
-A pasta [evidencias/](evidencias/README.md) contém o índice de reuniões e um [inventário de evidências](evidencias/inventario-de-evidencias.md), com o estado documental, as capturas ainda necessárias e os critérios de anonimização. Na revisão de 08/12/2026, não foram localizados arquivos de captura de tela, imagens, PDFs ou vídeos anexados nessa pasta. As gravações completas permanecem no ambiente autorizado de Teams/SharePoint.
+A pasta [evidencias/](evidencias/README.md) contém o índice de reuniões e o [inventário de evidências](evidencias/inventario-de-evidencias.md). Foi acrescentada uma referência externa ao [vídeo de evidência do projeto (OneDrive)](https://1drv.ms/v/c/fb652a2cbdd8c22a/IQCO-pSkdXgRTIQLKwWA6RoyAXHAy2yUtyrKQdIexRN7lFI?e=uA3Cs8). O vídeo permanece hospedado no OneDrive e não está anexado como arquivo ao GitHub; o acesso depende das permissões de compartilhamento configuradas no OneDrive. As gravações completas e transcrições de reuniões permanecem no ambiente autorizado de Teams/SharePoint.
 
 A pasta [diagramas/](diagramas/README.md) reúne quatro diagramas funcionais: visão geral das soluções, captação de contatos, consulta e acompanhamento e conclusão de protocolos. Os diagramas distinguem etapas automáticas demonstradas e ações manuais, e registram os pontos que ainda dependem de validação.
 
@@ -71,7 +71,7 @@ A pasta [diagramas/](diagramas/README.md) reúne quatro diagramas funcionais: vi
 | Documentação técnica das três soluções | Estruturada no repositório |
 | Site institucional | Publicação confirmada; URL pública registrada; data exata da publicação a confirmar |
 | 13 painéis | Quantidade informada; inventário preliminar preenchido; conciliação dos 13 nomes, relatórios e filtros ainda necessária |
-| Evidências visuais | Inventário e orientações publicados; capturas autorizadas e anonimizadas ainda a inserir |
+| Evidências visuais | Link externo do vídeo de evidência registrado; capturas autorizadas e anonimizadas ainda a inserir |
 | Diagramas | Quatro diagramas funcionais publicados; validação das configurações atuais permanece necessária |
 | Processos operacionais | Arquivos descritivos consolidados; validação de uso contínuo depende da clínica |
 
