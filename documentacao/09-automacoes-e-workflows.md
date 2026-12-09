@@ -452,7 +452,7 @@ As gravações completas permanecem no ambiente autorizado de Teams e SharePoint
 ## 21. Evidências relacionadas
 
 As evidências de automações deverão ser organizadas conforme a solução e o processo:
-- marketing e comunicação: evidencias/02-marketing-hub-pro/automacoes/;
+- marketing e comunicação: evidencias/02-marketing/automacoes/;
 - CRM, atendimento e vendas: evidencias/03-crm-e-vendas/processos/;
 - processos financeiros: pasta correspondente às evidências de controle financeiro, quando disponíveis.
 
