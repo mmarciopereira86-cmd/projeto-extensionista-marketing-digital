@@ -51,7 +51,7 @@ O responsável pelo projeto informou a existência de **13 painéis** no ambient
 
 Esse número corresponde ao conjunto de painéis do projeto e não exclusivamente à área de Marketing Hub Pro. Os conteúdos apresentados abrangem marketing, CRM, atendimento, procedimentos, protocolos, financeiro, estoque, satisfação e site.
 
-O repositório possui 13 fichas preparadas em indicadores/painel-01.md a indicadores/painel-13.md. Essas fichas são modelos de inventário e permanecem com os nomes e conteúdos pendentes de confirmação individual na plataforma.
+O repositório possui 13 fichas preliminares em indicadores/painel-01.md a indicadores/painel-13.md. As fichas 01 a 07 consolidam painéis ou áreas nomeadas nas reuniões; as fichas 08 a 13 organizam áreas e grupos de relatórios cuja classificação como painel independente ainda não foi comprovada. Todas permanecem sujeitas à conferência individual na plataforma.
 
 A existência de 13 arquivos no repositório não deve ser confundida com comprovação de 13 painéis nomeados e validados. A conferência deverá ser feita na lista real de painéis do HubSpot.
 
@@ -465,7 +465,7 @@ A existência de um painel não comprova, por si só, a completude dos dados ou 
 
 ## 23. Procedimento para completar o inventário dos 13 painéis
 
-As fichas em indicadores/painel-01.md a indicadores/painel-13.md devem ser preenchidas somente após consultar a lista atual de painéis no ambiente.
+As fichas em indicadores/painel-01.md a indicadores/painel-13.md já apresentam um inventário preliminar baseado nas reuniões. Após consultar a lista atual de painéis no ambiente, reconciliar os nomes e transferir ou consolidar as referências que sejam apenas relatórios ou atalhos.
 
 Para cada painel, registrar:
 
@@ -527,7 +527,7 @@ As reuniões demonstram a utilização de painéis e relatórios para acompanhar
 
 Entre os painéis explicitamente nomeados estão Consultas, Visão Geral, Marketing 2, Contas a Pagar, Contas a Receber e Visão Financeira, além das áreas de redes sociais e estoque demonstradas em momentos distintos. Outros nomes, como Comercial, Clientes e Atendimento, Anúncios, Sites e Pesquisa de Satisfação, aparecem nas fontes como grupos ou relatórios, sem comprovação suficiente para serem contados automaticamente como painéis independentes.
 
-O responsável pelo projeto informou a existência de 13 painéis no total. As transcrições consultadas não fornecem uma lista completa e validada dos 13 nomes. Por isso, o documento mantém as fichas individuais como modelos pendentes de conferência e diferencia painel de relatório.
+O responsável pelo projeto informou a existência de 13 painéis no total. As transcrições consultadas não fornecem uma lista completa e validada dos 13 nomes. Por isso, o inventário do repositório apresenta fichas preliminares para os itens identificados e para referências que ainda precisam ser classificadas, diferenciando painel de relatório.
 
 Também foram registradas situações em que filtros e dados precisavam de ajuste, especialmente nos relatórios de consultas, nos valores financeiros e no link da pesquisa de satisfação. As métricas do site apresentadas em 06/11/2026 foram consultadas antes da troca de DNS para o novo site, portanto não devem ser atribuídas automaticamente à nova versão publicada.
 
