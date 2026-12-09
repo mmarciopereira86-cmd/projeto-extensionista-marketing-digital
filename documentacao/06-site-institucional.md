@@ -2,89 +2,104 @@
 
 ## 1. Objetivo
 
-Este documento descreve o desenvolvimento do site institucional da Clínica Dra. Luiza Lopes utilizando o **HubSpot Content Starter**. O registro abrange a estrutura de páginas, a organização dos conteúdos, os recursos de navegação, os formulários e chamadas para ação, a revisão visual, a capacitação da equipe e as etapas relacionadas à publicação.
+Este documento descreve o desenvolvimento do site institucional da Clínica Dra. Luiza Lopes utilizando o **HubSpot Content Starter**. O registro abrange a estrutura de páginas, a organização dos conteúdos, os recursos de navegação, o catálogo de procedimentos, a galeria, as tecnologias, o blog, os formulários, as chamadas para ação, a capacitação da equipe e as etapas relacionadas à publicação.
 
-A descrição foi elaborada a partir das reuniões de revisão e treinamento realizadas em 29/10/2026, 05/11/2026 e 06/11/2026, além da confirmação posterior do responsável pelo projeto de que o site foi publicado e está no ar.
+A documentação foi elaborada a partir das reuniões de revisão de 29/10/2026 e 05/11/2026, do treinamento de edição realizado em 06/11/2026 e dos registros anteriores de demonstração de formulários e CRM em 16/06/2026. Também considera a confirmação posterior do responsável pelo projeto de que o site foi publicado e está no ar.
+
+O texto diferencia:
+- páginas e módulos apresentados no editor;
+- conteúdos que ainda dependiam de validação da clínica;
+- recursos demonstrados em reuniões específicas;
+- publicação confirmada posteriormente;
+- pontos cuja situação final ainda precisa ser conferida.
 
 ## 2. Solução utilizada
 
-O site foi desenvolvido no HubSpot Content Starter. A ferramenta foi utilizada para organizar páginas, editar conteúdos, gerenciar imagens e outros arquivos, configurar módulos visuais e disponibilizar páginas para acesso público.
+O site foi desenvolvido no **HubSpot Content Starter**, utilizado para organizar páginas, editar conteúdos, gerenciar imagens e arquivos, configurar módulos visuais e disponibilizar páginas para acesso público.
 
-A plataforma também foi utilizada para demonstrar recursos de análise do desempenho do site e do blog, incluindo informações sobre acessos, origem do tráfego e visualização por dispositivo.
+A plataforma também foi utilizada para apresentar recursos de análise do desempenho do site e do blog, incluindo informações sobre visitas, origem do tráfego, visualização por dispositivo e desempenho de páginas e conteúdos.
+
+A divisão de responsabilidades das três soluções HubSpot está documentada em [04-ferramentas-e-plataformas.md](04-ferramentas-e-plataformas.md).
 
 ## 3. Estrutura do site
 
-Durante o treinamento de 06/11/2026, foram apresentadas quatro páginas do site:
+No treinamento de 06/11/2026, foram identificadas quatro páginas na área **Conteúdo > Páginas do site**:
+
 1. **Página inicial (Home):** apresentação da clínica e acesso às principais áreas do site.
-2. **Política de privacidade:** página própria, acessível a partir da navegação/rodapé.
+2. **Política de Privacidade:** página própria, acessível pela navegação/rodapé.
 3. **Galeria de imagens:** apresentação visual dos ambientes da clínica.
-4. **Tecnologias e inovação:** página dedicada à apresentação das tecnologias utilizadas pela clínica.
+4. **Tecnologias e Inovação:** página dedicada à apresentação das tecnologias utilizadas pela clínica.
 
-Além dessas páginas, foi demonstrado o **blog**, administrado na área específica de conteúdo do HubSpot, e uma seção de catálogo de procedimentos integrada à navegação do site.
+Além dessas páginas, foi demonstrado o **blog**, administrado na área própria de conteúdo do HubSpot, separada da listagem de páginas do site. Também foram apresentadas seções e módulos de catálogo de procedimentos, informações da clínica, avaliações, perguntas frequentes, localização e contato.
 
-A estrutura apresentada em reunião é o registro da organização do site naquele momento. A lista final de páginas e endereços deverá ser conferida na versão pública atual.
+Landing pages, como termo de uso e ficha estética, foram apresentadas em área separada e não devem ser contadas automaticamente como páginas principais do site institucional.
+
+A lista final de páginas e endereços deverá ser conferida na versão pública atual antes de ser tratada como inventário definitivo.
 
 ## 4. Página inicial e navegação
 
-Nas revisões de 29/10/2026 e 05/11/2026 foram apresentados ajustes para tornar a navegação mais clara e reduzir a necessidade de rolagem e cliques sucessivos.
+Nas revisões de 29/10/2026 e 05/11/2026, foram apresentados ajustes para tornar a navegação mais clara e reduzir a necessidade de rolagem e cliques sucessivos.
 
 Entre os ajustes demonstrados estavam:
 - reorganização do cabeçalho e do menu de navegação;
 - posicionamento e apresentação do logotipo;
 - ajustes no destaque visual inicial e nas imagens;
-- redução da altura de algumas áreas da página;
+- reorganização das seções da página;
 - inclusão de chamadas para ação direcionadas ao agendamento ou ao contato com a clínica;
-- organização das seções para facilitar o acesso a procedimentos, informações sobre a clínica, localização, avaliações e blog;
-- adequação da política de privacidade à identidade visual do site, mantendo o conteúdo textual apresentado.
+- organização dos acessos a procedimentos, informações da clínica, localização, avaliações e blog;
+- adequação visual da página de Política de Privacidade à identidade do novo site.
 
 Na reunião de 29/10/2026, foi demonstrada uma correção no cabeçalho que antes ficava sobreposto à imagem principal, além da reunião dos elementos de navegação em uma área única. Na reunião de 05/11/2026, a equipe avaliou que a navegação estava mais simples e que as informações estavam mais fáceis de localizar.
 
 ## 5. Catálogo e apresentação de procedimentos
 
-As reuniões de 29/10/2026 e 05/11/2026 apresentaram uma reorganização da área de procedimentos.
+As reuniões de 29/10/2026, 05/11/2026 e 06/11/2026 apresentaram a reorganização da área de procedimentos.
 
 A estrutura demonstrada permitia:
 - agrupar procedimentos por categorias, como faciais, corporais, capilares, tecnologias e SPA;
 - apresentar imagem, nome, etiqueta e resumo do procedimento;
 - utilizar filtros para localizar os grupos de interesse;
-- abrir uma visualização com informações adicionais do procedimento;
-- utilizar chamadas para ação direcionadas ao WhatsApp.
+- abrir uma visualização com informações adicionais;
+- utilizar chamadas para ação direcionadas ao WhatsApp;
+- incluir ou reorganizar blocos de conteúdo.
 
-Também foi demonstrada a possibilidade de destacar determinados procedimentos e adicionar novos blocos de conteúdo.
+Na revisão de 29/10/2026, foi conferida a substituição do catálogo anterior por uma versão em PDF enviada pela equipe da clínica. A reunião registra que o primeiro arquivo disponível não era a versão atualizada; após o envio do documento atualizado, o endereço do botão foi alterado e o acesso ao PDF foi testado novamente durante a sessão.
 
-Durante a reunião de 06/11/2026, a equipe praticou a edição e a inclusão de blocos e categorias. Nessa atividade, foi identificada a necessidade de ampliar as opções de categorização para contemplar, por exemplo, cirurgias e cursos. A solicitação foi anotada para ajuste; os registros consultados não comprovam, por si só, que essa ampliação tenha sido concluída.
+Durante o treinamento de 06/11/2026, a equipe praticou a edição dos blocos e categorias. Nessa atividade, foi identificada a necessidade de ampliar as opções de categorização para contemplar, por exemplo, cirurgias e cursos. A solicitação foi registrada para ajuste; as gravações consultadas não comprovam, por si só, que essa ampliação tenha sido concluída.
 
-Os textos e informações de procedimentos apresentados no site precisavam ser conferidos pela clínica, especialmente quando havia conteúdo provisório ou sugestão inicial. A documentação não trata conteúdo de procedimento como validado clinicamente sem confirmação da equipe responsável.
+Os textos, imagens e informações dos procedimentos precisavam ser conferidos pela clínica. Na reunião de 29/10/2026, foi explicado que algumas descrições eram provisórias e poderiam estar desatualizadas, pois tinham sido utilizadas como referência para a estrutura. A documentação não trata conteúdo de procedimento como validado clinicamente sem confirmação da equipe responsável.
 
 ## 6. Galeria e apresentação dos ambientes
 
-Na revisão de 29/10/2026 e na apresentação de 05/11/2026, foi demonstrada uma área específica para a galeria de imagens da clínica.
+Nas reuniões de 29/10/2026 e 05/11/2026, foi demonstrada uma área específica para a galeria de imagens da clínica.
 
 Os ajustes apresentados incluíram:
 - imagens maiores e organizadas em uma página própria;
 - possibilidade de navegar entre imagens;
 - ampliação e visualização em tamanho maior;
 - organização por áreas ou temas;
-- inclusão futura de novas imagens e vídeos pela equipe.
+- chamadas para ação para conhecer a clínica e acessar outras áreas do site.
 
-A equipe avaliou positivamente a apresentação da galeria na reunião de 05/11/2026. Durante o treinamento de 06/11/2026, foram demonstrados os procedimentos para substituir, adicionar e organizar imagens no editor.
+Na reunião de 05/11/2026, a equipe avaliou positivamente a apresentação da galeria. Durante o treinamento de 06/11/2026, foram demonstrados os procedimentos para substituir, adicionar e organizar imagens no editor.
 
-A inclusão de novas imagens, vídeos e materiais institucionais dependia do envio e da seleção dos arquivos pela clínica. Quando uma imagem ou vídeo foi utilizado apenas como exemplo visual, isso não significa que o material seja a versão definitiva.
+A inclusão de novas imagens e vídeos dependia do envio e da seleção dos arquivos pela clínica. A demonstração de uma imagem ou vídeo como exemplo não significa que aquele material fosse a versão definitiva.
 
-## 7. Página de tecnologias e inovação
+## 7. Página de Tecnologias e Inovação
 
 A página de tecnologias foi apresentada como uma área específica para explicar equipamentos e recursos utilizados pela clínica.
 
 A estrutura demonstrada incluía:
 - título e descrição;
 - imagens relacionadas às tecnologias;
-- apresentação dos benefícios e da finalidade informada;
+- apresentação das informações fornecidas;
 - navegação entre os itens;
 - chamadas para ação relacionadas ao contato pelo WhatsApp.
 
-Na reunião de 05/11/2026, a estrutura da área foi aprovada pela integrante da equipe que participou da validação. Ao mesmo tempo, foram identificadas imagens e informações que precisavam de atualização ou confirmação, incluindo a identificação correta de determinados equipamentos. A equipe ficou de revisar e encaminhar materiais complementares.
+Na reunião de 29/10/2026, foi observado que parte das imagens e nomes de equipamentos ainda precisava ser atualizada em relação aos materiais mais recentes da clínica. A equipe informou que enviaria fotografias atualizadas e que preferia imagens dos próprios equipamentos.
 
-Assim, a aprovação da estrutura visual não deve ser interpretada como validação técnica de todos os nomes, imagens ou descrições dos equipamentos.
+Na reunião de 05/11/2026, a estrutura da área foi avaliada positivamente, mas também foram identificadas imagens e informações que precisavam de confirmação, incluindo a identificação correta de determinados equipamentos.
+
+Assim, a avaliação positiva da estrutura visual não deve ser interpretada como validação técnica de todos os nomes, imagens ou descrições dos equipamentos. A conferência do conteúdo técnico permaneceu sob responsabilidade da clínica.
 
 ## 8. Blog e conteúdos editoriais
 
@@ -92,25 +107,68 @@ Na reunião de 05/11/2026, foi apresentada a estrutura do blog, com organizaçã
 
 Também foi demonstrada uma estrutura de leitura com título, imagem, texto e opção para retornar à listagem do blog.
 
-A equipe informou que precisaria atualizar imagens e textos e reorganizar conteúdos que estavam desatualizados. A estrutura de navegação foi apresentada como preparada, mas a atualização editorial dos artigos foi deixada para a equipe da clínica.
+A equipe informou que precisava atualizar imagens e textos e reorganizar conteúdos que estavam desatualizados. A estrutura de navegação foi apresentada, mas a atualização editorial dos artigos foi atribuída à equipe da clínica.
 
 No treinamento de 06/11/2026, foram demonstrados o acesso à área de blog no HubSpot, a edição de imagens e textos e a consulta das métricas relacionadas aos conteúdos.
 
-## 9. Formulários, contato e chamadas para ação
+## 9. Formulários, chatbot e mecanismos de contato
 
-As reuniões de revisão abordaram formulários e elementos de contato do site, incluindo chamadas para ação direcionadas ao WhatsApp.
+As gravações identificam quatro fluxos distintos de coleta ou encaminhamento de informações. Eles possuem finalidades diferentes e não devem ser tratados como um único formulário.
 
-Na reunião de 29/10/2026, foi demonstrado o fluxo em que o visitante preenche informações no formulário de avaliação e o registro é encaminhado para o ambiente HubSpot, criando um contato para acompanhamento pela equipe. A reunião também apresentou a área de localização, endereço, redes sociais e acesso a uma rota por meio de mapa.
+### 9.1 Formulário de interesse do site
 
-Na reunião de 05/11/2026, foram revisados o formulário, os elementos de contato e a navegação para WhatsApp. A transcrição registra que esses elementos foram apresentados como configurados no ambiente naquele momento.
+No treinamento de 16/06/2026, foi testado um formulário que coletava informações como nome, telefone, e-mail e área ou tipo de procedimento de interesse.
 
-A validação operacional definitiva deve considerar testes realizados na versão pública atual: preenchimento do formulário, recebimento dos dados, criação ou associação do contato no CRM e funcionamento dos links de contato. A presença do formulário no editor, isoladamente, não substitui esse teste.
+Após o envio demonstrado:
+- a submissão apareceu na área de formulários da caixa de entrada;
+- os dados preenchidos ficaram disponíveis para consulta;
+- um contato foi criado automaticamente no CRM;
+- a origem apareceu como Formulário;
+- a classificação foi apresentada como Novo contato;
+- o interesse informado ficou associado ao registro.
 
-## 10. Política de privacidade
+A equipe recebeu orientação para conferir os dados e atribuir manualmente o proprietário do contato quando o registro fosse criado sem responsável definido.
 
-A política de privacidade foi apresentada como uma página própria do site. Na revisão de 05/11/2026, foi explicado que o texto existente foi mantido, enquanto a apresentação visual foi ajustada para acompanhar o padrão gráfico do novo site.
+Esse teste comprova o comportamento do formulário utilizado naquela sessão. Não comprova, isoladamente, que todos os formulários da versão atual do site publicado estejam conectados e funcionando da mesma forma.
 
-A conferência jurídica e a atualização do conteúdo da política, caso necessárias, devem ser realizadas pela clínica ou por profissional responsável. A documentação do projeto registra a estrutura e a apresentação demonstradas, não uma auditoria jurídica do texto.
+### 9.2 Chatbot de atendimento
+
+Na mesma reunião de 16/06/2026, foi demonstrado um chatbot com opções relacionadas a conhecer procedimentos, solicitar atendimento e informar se a pessoa era paciente nova ou já atendida.
+
+No exemplo, o chatbot coletou informações de identificação, contato e interesse. Ao final:
+- a conversa ficou registrada na caixa de entrada;
+- o histórico pôde ser consultado em conversas fechadas;
+- o contato foi criado no CRM;
+- a origem foi identificada como Chatbot;
+- as informações fornecidas ficaram disponíveis para acompanhamento.
+
+A reunião esclareceu que o chatbot não realizava o agendamento automático da consulta naquele fluxo. A equipe precisava dar continuidade ao atendimento, inclusive pelo WhatsApp.
+
+### 9.3 Landing page de agendamento de avaliação
+
+No treinamento de 16/06/2026, foi apresentada uma landing page de avaliação cujo botão direcionava o visitante para o WhatsApp. O fluxo não realizava o agendamento automaticamente: a equipe continuava responsável por conversar com a pessoa e definir a consulta.
+
+Na revisão do site de 29/10/2026, foi apresentado um formulário de avaliação revisado, com coleta de dados e comportamento de criação de contato no HubSpot descrito durante a reunião. Essa apresentação não equivale a um teste completo de envio da versão pública final.
+
+### 9.4 Ficha de avaliação presencial
+
+Também foi apresentada uma ficha de avaliação preenchida presencialmente em iPad. Esse recurso era distinto do formulário público do site e estava relacionado à coleta de informações durante o atendimento na clínica.
+
+O documento não reproduz perguntas clínicas nem dados coletados pela ficha. Essas informações devem permanecer protegidas e acessíveis apenas aos usuários autorizados.
+
+### 9.5 Validação da versão pública
+
+A integração dos formulários da versão pública atual deve ser confirmada por teste: preencher com dados autorizados de teste, conferir o recebimento da submissão, verificar a criação ou associação do contato, confirmar a origem registrada e testar os links de WhatsApp.
+
+A documentação detalhada dos quatro fluxos está em [solucoes/content-starter/formularios-e-contatos.md](../solucoes/content-starter/formularios-e-contatos.md).
+
+## 10. Política de Privacidade
+
+A Política de Privacidade foi apresentada como uma página própria do site, com acesso pelo rodapé.
+
+Na revisão de 05/11/2026, foi explicado que o texto existente foi mantido, enquanto a apresentação visual foi ajustada para acompanhar a identidade do novo site.
+
+A conferência jurídica e a atualização do conteúdo da política, caso necessárias, devem ser realizadas pela clínica ou por profissional responsável. A documentação registra a estrutura e a apresentação demonstradas, não uma auditoria jurídica do texto.
 
 ## 11. Editor, arquivos e autonomia da equipe
 
@@ -118,9 +176,9 @@ O treinamento de 06/11/2026 foi dedicado à orientação prática de edição do
 
 ### 11.1 Organização de arquivos
 
-Foi demonstrada a área de arquivos do HubSpot e a organização de pastas relacionadas a atendimento, financeiro, marketing e ao site da clínica. Dentro da pasta do site, os materiais foram organizados por assuntos, como tecnologias, catálogo, clínica e procedimentos.
+Foi demonstrada a área de arquivos do HubSpot e a organização de pastas relacionadas a atendimento, financeiro, marketing e ao site da clínica. Dentro da pasta do site, os materiais foram organizados por temas, como tecnologias, catálogo, clínica e procedimentos.
 
-Também foi explicado que imagens utilizadas diretamente nas páginas devem ser substituídas ou atualizadas com cuidado, pois alterações ou exclusões de arquivos vinculados podem afetar o conteúdo exibido no site.
+Também foi explicado que imagens utilizadas diretamente nas páginas podiam estar vinculadas ao conteúdo. Por isso, mover ou excluir um arquivo sem verificar seu uso poderia fazer a imagem deixar de aparecer no site.
 
 ### 11.2 Edição de páginas e módulos
 
@@ -133,11 +191,11 @@ A equipe recebeu orientação sobre:
 - edição de botões e links;
 - atualização de categorias de procedimentos;
 - utilização de pré-visualização;
-- aplicação das alterações e atualização/publicação das páginas.
+- aplicação das alterações e atualização das páginas.
 
-Também foram apresentados os temas e estilos globais, com orientação para evitar alterações não planejadas em cores, fontes e componentes que afetam diversas áreas do site.
+Também foram apresentados os temas e estilos globais, com orientação para evitar alterações não planejadas em cores, fontes, botões e componentes que afetam diversas áreas do site.
 
-### 11.3 Prática acompanhada e pontos identificados
+### 11.3 Prática acompanhada
 
 A gravação de 06/11/2026 registra a participação prática de integrante da equipe na substituição de imagens, edição de textos e navegação entre seções, galerias e tecnologias.
 
@@ -151,11 +209,18 @@ Esse registro demonstra uma verificação visual em dispositivo móvel durante a
 
 ## 13. SEO, domínio e publicação
 
-Durante o treinamento de 06/11/2026, foi mencionada a necessidade de concluir a configuração de meta description após a realização dos registros de DNS. Naquele momento, o site antigo ainda estava no ar, e a equipe aguardava o apontamento do domínio para o novo site.
+Durante o treinamento de 06/11/2026, foi mencionada a necessidade de concluir a configuração da meta description após a realização dos registros de DNS. Naquele momento, o site antigo ainda estava no ar, e a equipe aguardava o apontamento do domínio para o novo site.
 
-A mesma reunião registrou que, após a mudança de DNS, seriam realizadas as etapas finais de meta description e uma conferência geral.
+A reunião explicou que, após a mudança de DNS, seriam realizadas as etapas finais de meta description e uma conferência geral. Também foi comentado que uma funcionalidade de otimização apresentada no editor não estava disponível no plano utilizado naquele momento; por isso, não se afirma que tenha sido executada uma auditoria completa de SEO.
 
-Posteriormente, o responsável pelo projeto confirmou que o novo site foi publicado e está no ar. Portanto, a publicação é considerada uma entrega realizada, mas a data exata da entrada em produção não está estabelecida pelas transcrições consultadas. A URL pública e a confirmação das configurações finais de SEO deverão ser inseridas após conferência.
+Posteriormente, o responsável pelo projeto confirmou que o novo site foi publicado e está no ar. Assim:
+- **Publicação:** confirmada pelo responsável;
+- **Data exata da publicação:** ainda não registrada;
+- **URL pública:** ainda não informada neste documento;
+- **Meta description e SEO final:** situação posterior precisa ser conferida;
+- **Registros DNS utilizados:** não detalhados nas transcrições consultadas.
+
+A documentação específica de domínio, SEO e publicação está em [solucoes/content-starter/seo-e-publicacao.md](../solucoes/content-starter/seo-e-publicacao.md).
 
 ## 14. Relatórios e análise de desempenho
 
@@ -168,15 +233,17 @@ No treinamento de 06/11/2026, foi apresentada a área de análise do site no Hub
 - sessões e desempenho por página;
 - métricas específicas do blog e de seus conteúdos.
 
-A reunião teve caráter demonstrativo e de orientação sobre onde consultar os relatórios. Os valores exibidos naquele momento não são tratados aqui como resultados atuais ou como comprovação de crescimento. A documentação dos indicadores será realizada separadamente em `documentacao/12-relatorios-e-indicadores.md` e na pasta `indicadores/`.
+Durante a reunião, foi citado um exemplo de 179 acessos. Esse valor representa o dado exibido naquela sessão, não uma métrica atual nem evidência de crescimento do tráfego.
+
+A reunião também mostrou a possibilidade de consultar o desempenho de páginas e publicações específicas e aplicar filtros nos relatórios. A documentação dos indicadores está em [12-relatorios-e-indicadores.md](12-relatorios-e-indicadores.md) e na pasta de indicadores.
 
 ## 15. Cronologia das atividades relacionadas ao site
 
 | Data | Atividade | O que o registro demonstra |
 |---|---|---|
-| 29/10/2026 | Revisão de ajustes do site | Comparação com o site anterior e apresentação de melhorias em navegação, procedimentos, galeria, vídeos e conteúdos |
-| 05/11/2026 | Apresentação e avaliação da estrutura | Revisão do blog, página inicial, procedimentos, catálogo, galeria, tecnologias, formulários e visualização em celular |
-| 06/11/2026 | Treinamento prático de edição | Orientação e prática de edição de arquivos, páginas, imagens, textos, blocos, categorias e consulta de relatórios |
+| 29/10/2026 | Revisão de ajustes do site | Apresentação de melhorias em navegação, catálogo, galeria e tecnologias; atualização e teste do direcionamento do catálogo em PDF |
+| 05/11/2026 | Apresentação e avaliação da estrutura | Revisão da página inicial, procedimentos, catálogo, galeria, tecnologias, blog, formulários, política de privacidade e visualização em celular |
+| 06/11/2026 | Treinamento prático de edição | Orientação e prática de edição de arquivos, páginas, imagens, textos, módulos, categorias e consulta de relatórios |
 
 As datas acima são as datas das reuniões. Não devem ser interpretadas automaticamente como datas de conclusão das alterações ou da publicação do site.
 
@@ -186,38 +253,49 @@ As datas acima são as datas das reuniões. Não devem ser interpretadas automat
 |---|---|
 | Desenvolvimento do site no Content Starter | Desenvolvido e apresentado nas reuniões de revisão |
 | Estrutura de páginas e navegação | Apresentada e avaliada pela equipe |
-| Catálogo e apresentação de procedimentos | Estrutura apresentada; conteúdo e categorias sujeitos a atualização e validação |
+| Catálogo e apresentação de procedimentos | Estrutura apresentada; link de catálogo em PDF atualizado e testado em 29/10; categorias adicionais solicitadas em 06/11 |
 | Galeria de imagens | Estrutura apresentada e avaliada positivamente |
 | Página de tecnologias | Estrutura apresentada; algumas imagens e informações precisavam de conferência |
 | Blog | Estrutura apresentada; textos e imagens ainda precisavam de atualização pela equipe |
-| Formulário e chamadas de contato | Recursos apresentados; validar o fluxo na versão pública atual |
+| Formulário de interesse | Teste de criação de contato demonstrado em 16/06/2026 |
+| Chatbot | Demonstrado; a equipe precisava realizar o agendamento manualmente |
+| Landing page de avaliação | Direcionamento para WhatsApp demonstrado em junho; formulário revisado apresentado em outubro |
+| Ficha de avaliação presencial | Fluxo em iPad apresentado em treinamento |
 | Treinamento de edição | Realizado com prática acompanhada em 06/11/2026 |
 | Visualização em celular | Verificação visual realizada durante a reunião de 05/11/2026 |
-| Publicação do site | Confirmada posteriormente pelo responsável pelo projeto |
+| Publicação do site | Confirmada posteriormente pelo responsável |
 | Data exata e URL pública | A acrescentar após confirmação |
 | Meta description e revisão final de SEO | Pendência registrada em 06/11/2026; situação posterior a confirmar |
 | Filtros adicionais para cirurgias e cursos | Solicitação registrada em 06/11/2026; conclusão posterior não comprovada nos registros consultados |
 | Atualização de imagens e artigos do blog | Atividades atribuídas à equipe da clínica; conclusão posterior a confirmar |
 
-A tabela apresenta a situação documentada nos registros consultados e não afirma que todas as pendências históricas permanecem abertas atualmente.
+A tabela apresenta a situação documentada nos registros consultados e não afirma que todas as pendências históricas permaneçam abertas atualmente.
 
 ## 17. Evidências relacionadas
 
-As evidências do site deverão ser organizadas em `evidencias/01-site-institucional/`, preferencialmente com capturas de:
+As evidências do site deverão ser organizadas em evidencias/01-site-institucional/, preferencialmente com capturas de:
 - página inicial e navegação;
 - páginas institucionais;
 - catálogo e filtros de procedimentos;
 - galeria e página de tecnologias;
 - blog;
-- formulário e chamadas de contato;
+- formulários e chamadas de contato;
 - editor e prática de edição;
 - publicação e visualização pública;
 - relatórios de acesso.
+
+Registros de referência:
+- **16/06/2026:** teste do formulário de interesse, chatbot, caixa de entrada e ficha de avaliação.
+- **29/10/2026:** revisão da navegação, catálogo, galeria, tecnologias e formulário de avaliação.
+- **05/11/2026:** apresentação e avaliação da estrutura do site.
+- **06/11/2026:** treinamento prático de edição no Content Starter.
 
 Cada captura deve indicar data, contexto e documento relacionado. Antes de sua publicação, devem ser removidos ou anonimizados dados pessoais, informações clínicas, dados de contato e quaisquer informações confidenciais.
 
 ## 18. Síntese
 
 O site institucional foi desenvolvido no HubSpot Content Starter e passou por ciclos de revisão, apresentação e treinamento com a equipe da clínica. As reuniões de 29/10/2026 e 05/11/2026 registram ajustes de navegação, procedimentos, galeria, tecnologias, blog, formulários e conteúdo institucional. Em 06/11/2026, foi realizado treinamento prático para orientar a equipe na edição e manutenção do site.
+
+As gravações demonstram quatro páginas principais no editor, além do blog administrado separadamente e de landing pages com finalidades próprias. Também mostram que formulário de interesse, chatbot, landing page de avaliação e ficha presencial eram fluxos distintos, com diferentes formas de coleta e encaminhamento.
 
 A equipe avaliou positivamente a estrutura apresentada e realizou uma verificação visual pelo celular. Na reunião de 06/11/2026 ainda havia etapas de DNS, SEO e ajustes editoriais a acompanhar. Posteriormente, o responsável pelo projeto confirmou que o site foi publicado e está no ar. A data exata da publicação, a URL pública e a situação final dos ajustes específicos serão acrescentadas após confirmação.
