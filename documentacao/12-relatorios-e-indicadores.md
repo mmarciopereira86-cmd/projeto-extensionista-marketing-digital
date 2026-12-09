@@ -2,75 +2,107 @@
 
 ## 1. Objetivo
 
-Este documento consolida os relatórios e painéis apresentados durante o projeto da Clínica Dra. Luiza Lopes. O foco é explicar quais áreas de acompanhamento foram demonstradas, quais informações cada conjunto de relatórios permitia consultar e quais limitações de dados ou filtros foram identificadas.
+Este documento consolida os painéis, relatórios e indicadores apresentados durante o projeto da Clínica Dra. Luiza Lopes.
 
-O responsável pelo projeto informou a existência de **13 painéis** no ambiente. As gravações consultadas, entretanto, apresentam nomes de alguns painéis e áreas de relatórios, sem fornecer um inventário completo e inequívoco dos 13 itens. Por isso, este documento registra os painéis e grupos de relatórios identificáveis nas reuniões e mantém a conferência individual dos 13 painéis como etapa necessária.
+O objetivo é registrar:
+- quais áreas da operação foram acompanhadas por relatórios;
+- quais indicadores e dimensões foram demonstrados;
+- quais filtros e períodos foram utilizados;
+- quais inconsistências foram identificadas durante as validações;
+- quais painéis foram explicitamente nomeados nas reuniões;
+- quais grupos aparecem apenas como relatórios ou áreas de análise;
+- o que ainda precisa ser conferido no inventário informado de 13 painéis.
+
+O responsável pelo projeto informou a existência de **13 painéis** no ambiente. As gravações consultadas, contudo, não apresentam uma relação única, completa e inequívoca com os nomes dos 13 painéis. Por isso, este documento não inventa nomes nem trata todo grupo de relatórios como um painel separado.
+
+Os valores exibidos nas reuniões são registros históricos das telas consultadas naquelas datas. Não representam indicadores atuais nem resultados consolidados do projeto.
 
 ## 2. Conceitos utilizados
 
-Para esta documentação, é importante diferenciar:
+Para evitar que a quantidade de relatórios seja confundida com a quantidade de painéis, adotam-se as seguintes definições:
 
-- **Painel:** página ou agrupamento que reúne vários relatórios relacionados a um tema.
-- **Relatório:** visualização individual, como gráfico, tabela, indicador ou lista, que apresenta dados segundo propriedades e filtros.
-- **Indicador:** medida utilizada para acompanhar uma dimensão do processo, como quantidade de consultas, valor recebido, taxa de comparecimento ou volume de acessos.
-- **Filtro:** critério aplicado ao relatório, por exemplo, período, status, origem, profissional ou forma de pagamento.
+| Termo | Significado utilizado neste documento |
+|---|---|
+| Painel | Página ou agrupamento que reúne vários relatórios relacionados a uma área ou finalidade |
+| Relatório | Visualização individual, como gráfico, tabela, indicador ou lista, construída a partir de propriedades e filtros |
+| Indicador | Medida utilizada para acompanhar uma dimensão do processo, como quantidade de consultas, valor recebido, taxa de comparecimento ou volume de acessos |
+| Filtro | Critério aplicado a um relatório, como período, status, origem, profissional, categoria ou forma de pagamento |
+| Grupo de relatórios | Conjunto de visualizações ou atalhos relacionados a um tema, sem confirmação de que constituam um painel independente |
 
-Uma transcrição pode mencionar vários relatórios dentro de um único painel. Portanto, a quantidade de relatórios não deve ser confundida com a quantidade de painéis.
+Uma mesma área pode conter vários relatórios. Uma reunião pode demonstrar vários relatórios dentro de um painel ou apresentar atalhos de relatórios sem identificar o nome do painel correspondente.
 
 ## 3. Fontes e contexto dos registros
 
 Os principais registros utilizados para este inventário são:
 
-- **23/07/2026 — [Sync] Dra Luiza Lopes & HAL Company:** demonstração de relatórios de consultas, agendamentos, cancelamentos, faltas, procedimentos, origem e uma visão geral em construção.
-- **12/08/2026 — [Treinamento + Encerramento de Projeto] Dra Luiza & HAL Company:** apresentação de painéis financeiros, indicadores de contas a pagar, contas a receber e visão financeira.
-- **09/10/2026 — [Treinamento Receitas Médicas] Dra Luiza & HAL Company:** apresentação de painéis executivos, comerciais, atendimento, marketing, redes sociais, financeiro, consultas, anúncios, site, estoque e satisfação.
-- **06/11/2026 — [Sync] Dra Luiza Lopes & HAL Company:** demonstração da área de análise do site institucional, com métricas de tráfego, visitas, origem e desempenho das páginas.
+| Data | Registro | Conteúdo demonstrado |
+|---|---|---|
+| 23/07/2026 | [Sync] Dra Luiza Lopes & HAL Company 23_07 | Painel Consultas, filtros por período, relatórios de procedimentos e visão geral do CRM em construção |
+| 12/08/2026 | [Treinamento + Encerramento de Projeto] Dra Luiza & HAL Company | Painéis Contas a Pagar, Contas a Receber e Visão Financeira, com validação de dados financeiros |
+| 29/09/2026 | [Treinamento] Controle de estoque 29_09 | Consulta do painel de estoque após exercícios de entrada e saída |
+| 09/10/2026 | [Treinamento Receitas Médicas] Dra Luiza & Hal Company | Apresentação de relatórios, acessos por usuário, pesquisa de satisfação, financeiro e outras áreas |
+| 06/11/2026 | [Sync] Dra Luiza Lopes & HAL Company 06_11 | Área Analisar do Content Starter, com métricas do site e do blog |
 
-As informações descritas a seguir correspondem ao que foi demonstrado nessas reuniões. Valores exibidos durante as apresentações são referências daquele momento e não devem ser tratados como indicadores atuais.
+As transcrições mostram as telas e explicações disponíveis nas datas dos encontros. Uma demonstração não comprova que o painel estivesse finalizado, que todos os dados fossem completos ou que os filtros estivessem validados.
 
-## 4. Painel de consultas e agendamentos
+## 4. Quantidade informada de painéis
 
-### 4.1 Finalidade
+O responsável pelo projeto informou a existência de **13 painéis** no ambiente de acompanhamento.
 
-O painel de consultas foi apresentado na reunião de 23/07/2026 para permitir o acompanhamento das consultas agendadas e de seus respectivos resultados. O objetivo era apoiar a rotina da equipe e fornecer dados para as reuniões mensais de acompanhamento da clínica.
+Esse número corresponde ao conjunto de painéis do projeto e não exclusivamente à área de Marketing Hub Pro. Os conteúdos apresentados abrangem marketing, CRM, atendimento, procedimentos, protocolos, financeiro, estoque, satisfação e site.
 
-### 4.2 Relatórios e indicadores demonstrados
+O repositório possui 13 fichas preparadas em indicadores/painel-01.md a indicadores/painel-13.md. Essas fichas são modelos de inventário e permanecem com os nomes e conteúdos pendentes de confirmação individual na plataforma.
+
+A existência de 13 arquivos no repositório não deve ser confundida com comprovação de 13 painéis nomeados e validados. A conferência deverá ser feita na lista real de painéis do HubSpot.
+
+## 5. Painel Consultas
+
+### 5.1 Finalidade
+
+Na reunião de 23/07/2026, foi demonstrado um painel denominado **Consultas**. A finalidade era permitir que a clínica acompanhasse os agendamentos e os resultados dos atendimentos, especialmente para apoiar as reuniões mensais da equipe.
+
+Durante a demonstração, foi explicado que cada painel reunia vários relatórios. A equipe poderia consultar os dados diretamente no relatório, sem precisar exportar todos os registros a cada reunião.
+
+### 5.2 Relatórios e indicadores demonstrados
 
 Entre as informações apresentadas estavam:
-- quantidade de agendamentos por dia;
+- agendamentos por dia;
 - agendamentos por semana;
 - agendamentos por mês;
 - agendamentos por trimestre;
 - agendamentos por ano;
 - agendamentos por tipo de consulta;
-- consultas realizadas;
+- consultas agendadas;
 - consultas confirmadas;
+- consultas realizadas;
 - consultas canceladas;
-- consultas reagendadas;
 - consultas em que o paciente faltou;
 - taxa de comparecimento;
 - consultas agendadas por profissional;
 - consultas realizadas por profissional;
 - retornos agendados por profissional;
-- motivos e consultas por período.
+- procedimentos por categoria;
+- procedimentos mais procurados.
 
-A equipe solicitou que os principais relatórios fossem visualizados por mês, para facilitar a comparação nas reuniões mensais. Durante a reunião, alguns filtros que estavam configurados para o ano inteiro foram alterados ou indicados para alteração para o período mensal.
+A clínica solicitou que os principais relatórios fossem visualizados por mês, para facilitar a análise nas reuniões mensais. Na reunião, alguns relatórios estavam configurados para o ano inteiro e foram ajustados ou indicados para ajuste ao período mensal.
 
-### 4.3 Validação e limitações identificadas
+### 5.3 Validação e divergência de dados
 
-Na reunião de 23/07/2026, foi conferido um relatório de consultas realizadas comparando o resultado exibido com os registros filtrados no CRM. Em outro teste, foi identificada uma divergência: um protocolo que constava como realizado não aparecia no relatório correspondente. O responsável pelo projeto identificou a necessidade de corrigir o filtro e informou que faria o ajuste.
+Na reunião de 23/07/2026, foi comparado um relatório de consultas realizadas com os registros filtrados diretamente no CRM.
 
-Assim, o painel foi demonstrado e parcialmente validado, mas a própria reunião também registrou ajustes de filtros e dados que precisavam de conferência. A existência do relatório não comprova que todos os registros estivessem sendo contabilizados corretamente naquela data.
+Durante a conferência, um protocolo que aparecia como realizado no registro individual não estava sendo contabilizado no relatório correspondente. O responsável identificou que o filtro do relatório precisava de correção e informou que faria o ajuste.
 
-## 5. Visão geral e visão executiva
+A mesma reunião mostrou que o painel precisava de filtros mensais para alguns indicadores, pois os números anuais não atendiam à necessidade da reunião mensal da clínica.
 
-As reuniões de 23/07/2026 e 09/10/2026 apresentaram uma visão geral do CRM, posteriormente chamada de **Visão Executiva** em uma das demonstrações.
+**Situação documentada:** painel e relatórios demonstrados, com ajuste de período e uma divergência de filtro identificada. A gravação não comprova a validação final de todos os relatórios após as correções.
 
-A finalidade era reunir em um mesmo local indicadores de diferentes áreas para oferecer uma leitura resumida da operação.
+## 6. Visão Geral e Visão Executiva
 
-### 5.1 Indicadores mencionados
+### 6.1 Visão Geral em construção
 
-Entre os indicadores apresentados ou planejados estavam:
+Na reunião de 23/07/2026, foi apresentada uma área denominada **Visão Geral**, explicada como um painel em construção para reunir informações gerais do CRM.
+
+Os indicadores mencionados incluíam:
 - novos contatos;
 - consultas confirmadas;
 - procedimentos criados;
@@ -82,53 +114,58 @@ Entre os indicadores apresentados ou planejados estavam:
 - taxa de ganho de procedimentos;
 - receita por procedimento;
 - negócios em aberto por etapa;
-- procedimentos mais realizados ou vendidos;
+- procedimentos mais vendidos;
 - evolução mensal da receita;
 - protocolos realizados por mês.
 
-Na reunião de 23/07, o painel de visão geral ainda estava em construção e havia um ajuste de filtro relacionado à origem dos pacientes. Em 09/10, a Visão Executiva foi apresentada como um agrupamento de relatórios com informações de procedimentos, protocolos, financeiro e operação.
+Na tela, foi mostrado um exemplo de receita mensal histórica, mas o próprio responsável apontou necessidade de corrigir o filtro de origem dos pacientes. Portanto, os valores exibidos não são apresentados aqui como resultado validado.
 
-### 5.2 Limites de interpretação
+### 6.2 Visão Executiva
 
-Os valores mostrados nas reuniões eram dados do ambiente no período demonstrado, sujeitos a alteração conforme novos registros fossem incluídos e filtros fossem atualizados. Não devem ser utilizados como resultado consolidado do projeto sem delimitação de período, fonte e conferência.
+Na reunião de 09/10/2026, foi apresentada uma visão de caráter executivo, com relatórios de procedimentos, protocolos, financeiro e operação.
 
-## 6. Relatórios comerciais
+A gravação demonstra a finalidade de reunir informações para acompanhamento gerencial. Entretanto, não permite confirmar que todos os indicadores planejados em julho já estivessem consolidados ou que o painel estivesse validado em todos os seus filtros.
 
-Na reunião de 09/10/2026 foi apresentado um conjunto de relatórios comerciais. A transcrição não registra todos os nomes individuais, mas explica que a área reunia indicadores relacionados à movimentação comercial e aos negócios.
+**Situação documentada:** visão geral apresentada em desenvolvimento em julho e visão executiva apresentada em outubro. A composição atual e a relação exata entre essas denominações devem ser conferidas no ambiente.
 
-Os relatórios comerciais deverão ser inventariados diretamente no ambiente para identificar com precisão:
-- quantidade de negócios por etapa;
+## 7. Relatórios comerciais
+
+Na reunião de 09/10/2026, foi apresentado um conjunto de relatórios comerciais relacionados à movimentação dos negócios.
+
+Os temas apresentados no projeto incluíam:
+- negócios por etapa;
 - procedimentos e protocolos criados;
 - procedimentos realizados;
 - negócios em aberto;
 - evolução por período;
 - resultados por origem, quando disponíveis.
 
-Não se deve presumir que todos esses indicadores estavam reunidos em um único painel ou que todos estavam validados na reunião.
+A reunião não fornece uma lista inequívoca de todos os nomes individuais dos relatórios comerciais. Por isso, os temas acima são registrados como dimensões de acompanhamento, não como nomes de painéis independentes.
 
-## 7. Relatórios de clientes e atendimento
+## 8. Relatórios de clientes e atendimento
 
-Na reunião de 09/10/2026 foi apresentado um conjunto denominado durante a demonstração como **Clientes e Atendimento**.
+Nas reuniões de julho e outubro foram apresentados relatórios para acompanhar a base de contatos e a rotina de atendimento.
 
 Os indicadores mencionados incluíam:
-- consultas realizadas por origem;
-- origem dos contatos ou pacientes;
+- origem dos contatos e pacientes;
 - pacientes ativos;
 - pacientes inativos;
 - novos contatos;
 - procedimentos desejados por origem;
+- consultas realizadas por origem;
 - procedimentos mais procurados;
-- quantidade por procedimento.
+- quantidade por procedimento;
+- consultas por tipo.
 
-Também foi mostrada a possibilidade de analisar as origens de agendamento, com exemplos de indicação, Instagram, atendimento presencial, Google e TikTok. Os quantitativos apresentados eram dados daquele momento e não são reproduzidos como estatísticas atuais.
+Também foram mencionados canais como indicação, Instagram, atendimento presencial, Google e TikTok.
 
-A transcrição observou que alguns relatórios de pacientes ainda estavam em ajuste, incluindo o total de novos contatos. Portanto, a situação de cada indicador deve ser validada antes de sua utilização em análises conclusivas.
+A transcrição de 09/10/2026 apresenta esse conteúdo como área de relatórios e não confirma, de forma inequívoca, que todos os grupos constituam painéis separados. Os filtros e os totais devem ser conferidos diretamente na plataforma.
 
-## 8. Relatórios de procedimentos e protocolos
+## 9. Relatórios de procedimentos e protocolos
 
 Os relatórios de procedimentos e protocolos foram apresentados em diferentes reuniões, especialmente em 23/07/2026 e 09/10/2026.
 
-Os indicadores e dimensões mencionados incluíam:
+As dimensões mencionadas incluíam:
 - procedimentos mais procurados;
 - quantidade por procedimento;
 - procedimentos por categoria, como facial, corporal e capilar;
@@ -140,70 +177,101 @@ Os indicadores e dimensões mencionados incluíam:
 - ticket médio;
 - receita por procedimento.
 
-Na reunião de 09/10/2026, foi explicada a importância de separar procedimentos de protocolos para que a clínica pudesse acompanhar cada tipo de atividade sem misturar serviços pontuais e tratamentos recorrentes.
+Na reunião de 23/07/2026, foram demonstrados relatórios de procedimentos mais buscados, tipos de procedimentos e consultas realizadas por procedimento desejado. A clínica também solicitou visualizações mensais para facilitar a comparação entre períodos.
 
-O responsável pelo projeto informou que ainda seriam acrescentados relatórios específicos de procedimentos e protocolos, pois essa separação não estava totalmente refletida em uma das visões demonstradas. A conclusão dessa configuração deve ser confirmada no ambiente atual.
+Na reunião de 09/10/2026, foi reforçada a importância de separar procedimentos e protocolos para que os resultados não fossem misturados. As gravações consultadas não confirmam que todos os relatórios dessa separação tenham sido finalizados e validados.
 
-## 9. Painel de Marketing
+## 10. Área de Marketing
 
-Na reunião de 09/10/2026 foi apresentado um conjunto de relatórios relacionado a Marketing, com acesso previsto principalmente para a integrante da equipe responsável por essa frente.
+Na reunião de 23/07/2026, foi mencionado um painel denominado **Marketing 2**, que ainda estava em ajuste naquele momento.
 
-A demonstração relacionou o painel a:
+O conteúdo relacionado à frente de marketing incluía:
 - formulários;
+- captação de contatos;
 - conversão;
-- prospecção e captação de leads;
 - origem dos contatos;
 - atividades de marketing;
 - acompanhamento de anúncios e canais digitais.
 
-O acesso foi discutido segundo a função de cada integrante da equipe. A gravação explica que a integrante responsável pelo marketing teria acesso de visualização aos relatórios dessa área, enquanto os relatórios financeiros não deveriam ser compartilhados com esse perfil.
+Na reunião de 09/10/2026, também foram demonstrados relatórios e atalhos de marketing. O acesso foi organizado conforme a função dos integrantes da equipe.
 
-A nomenclatura exata do painel e a lista completa de relatórios precisam ser verificadas diretamente na plataforma. A reunião de 23/07 também menciona uma área chamada “Marketing 2” que ainda estava em ajuste naquele momento.
+A nomenclatura exata, o conjunto de relatórios e a situação atual do painel Marketing 2 precisam ser confirmados na plataforma. Não se afirma que o painel estivesse finalizado em julho.
 
-## 10. Relatórios de redes sociais e anúncios
+## 11. Relatórios de Redes Sociais e Anúncios
 
-Na reunião de 09/10/2026, foi apresentado um conjunto de relatórios de **Redes Sociais** e outro relacionado a **Anúncios**, destinado principalmente ao acompanhamento da equipe de marketing.
+### 11.1 Redes Sociais
 
-As informações mencionadas incluíam:
-- desempenho de redes sociais;
-- Instagram;
-- tráfego pago;
-- valores investidos em anúncios;
-- acompanhamento de gastos com mídia;
-- resultados associados aos anúncios e às campanhas.
+Na reunião de 06/08/2026, foram demonstrados relatórios de redes sociais com filtros por conta e período. A equipe pôde consultar indicadores do Instagram e abrir informações de publicações individuais.
 
-A transcrição não detalha todos os campos e indicadores individuais desses relatórios. O inventário específico deverá ser completado a partir das telas atuais, identificando quais redes e contas estavam efetivamente conectadas.
+As métricas visualizadas incluíam:
+- audiência ou seguidores;
+- quantidade de publicações;
+- interações;
+- compartilhamentos;
+- impressões;
+- cliques, quando disponíveis;
+- desempenho individual das publicações.
 
-## 11. Painel de Contas a Receber
+Na tela apresentada entre os dias 1º e 6 do mês, foram mencionados exemplos de audiência próxima de 50 mil, 35 publicações no mês, cerca de 3 mil interações, 7 compartilhamentos e impressões próximas de 70 a 80 mil na semana exibida. O responsável informou que a métrica de cliques ainda não estava sendo medida naquela visualização.
 
-O painel de Contas a Receber foi apresentado na reunião de 12/08/2026 e novamente em 09/10/2026.
+Esses números são históricos e não representam o desempenho atual das redes sociais.
 
-### 11.1 Indicadores demonstrados
+### 11.2 Anúncios
 
-O conjunto de relatórios permitia acompanhar:
+Na reunião de 06/08/2026, foi apresentada a área de análise de anúncios conectados ao HubSpot.
+
+Os relatórios demonstrados incluíam:
+- investimento por anúncio;
+- impressões;
+- alcance;
+- interações ou envolvimentos;
+- cliques;
+- taxa de cliques (CTR);
+- custo por clique (CPC);
+- resultados por anúncio e por período.
+
+Também foram mencionados exemplos históricos de um anúncio específico e de investimento acumulado na conta. Esses valores pertencem à visualização aberta durante a reunião e não devem ser tratados como orçamento atual ou resultado de uma única campanha.
+
+A criação, configuração e gestão dos anúncios eram realizadas na plataforma da Meta. O HubSpot foi demonstrado como ambiente para consultar dados das contas conectadas.
+
+### 11.3 Três relatórios destinados à Gabi
+
+Na reunião de 09/10/2026, ao apresentar a lista de relatórios disponíveis, o responsável explicou que três itens sem estrela eram destinados à Gabi e citou **Anúncios, Sites e Redes Sociais**.
+
+Esse trecho comprova a existência de três relatórios ou atalhos destinados à integrante responsável pela frente de marketing. Não comprova que fossem três painéis independentes.
+
+## 12. Painel Contas a Receber
+
+O painel **Contas a Receber** foi explicitamente apresentado como um dos painéis financeiros na reunião de 12/08/2026 e voltou a ser consultado em 09/10/2026.
+
+### 12.1 Indicadores demonstrados
+
+Os relatórios permitiam acompanhar:
 - total a receber no mês;
 - total recebido no mês;
-- valores vencidos;
-- evolução de recebimentos por mês;
-- recebimentos por forma de pagamento;
-- recebimentos por conta ou referência financeira;
+- total vencido;
+- evolução dos recebimentos por mês;
+- valores por forma de pagamento;
+- valores recebidos por conta corrente;
 - valores de cartão de crédito;
 - valores parcelados por Pix;
 - valores parcelados em dinheiro, quando registrados;
-- quantidade de parcelas por período;
+- quantidade de parcelas por período ou número da parcela;
 - status dos recebimentos.
 
-A reunião explicou a diferença entre valores que estavam previstos para entrar e valores cuja entrada já havia sido registrada.
+O responsável explicou que os relatórios permitiam separar os valores previstos dos valores efetivamente recebidos e visualizar os repasses conforme a conta de destino.
 
-### 11.2 Dependência da qualidade dos dados
+### 12.2 Dependência da qualidade dos dados
 
-Os relatórios dependiam do cadastro correto das parcelas, com valor, forma de pagamento, status e data prevista de recebimento. O responsável pelo projeto demonstrou exemplos de parcelas registradas individualmente e de baixa automática na data prevista em um cenário de cartão de crédito.
+Os relatórios dependiam do cadastro correto das parcelas, com valor, forma de pagamento, status e data prevista de recebimento.
 
-Em 09/10/2026 foi mencionada uma inconsistência em uma visualização de total a receber, que seria conferida. Por isso, os relatórios financeiros devem ser validados com os registros de origem antes de serem utilizados como fechamento financeiro.
+Nos treinamentos de agosto, foram demonstrados exemplos de parcelas cadastradas individualmente e da baixa automática por data prevista em cenário de cartão de crédito.
 
-## 12. Painel de Contas a Pagar
+Na reunião de 09/10/2026, foi observada uma inconsistência em uma visualização de total a receber. O responsável informou que faria uma conferência. A reunião não comprova que todos os relatórios financeiros tenham sido integralmente conciliados.
 
-O painel de Contas a Pagar foi apresentado em 12/08/2026 e revisitado em 09/10/2026.
+## 13. Painel Contas a Pagar
+
+O painel **Contas a Pagar** foi explicitamente apresentado como um dos três painéis financeiros na reunião de 12/08/2026 e foi revisitado em 09/10/2026.
 
 Os relatórios mencionados incluíam:
 - total de despesas em aberto no mês;
@@ -216,39 +284,41 @@ Os relatórios mencionados incluíam:
 - visualização das contas em formato de lista;
 - evolução mensal das despesas.
 
-A reunião explicou que a categoria permitia separar despesas como folha de pagamento, serviços, impostos, condomínio e outras referências utilizadas pela clínica.
+A reunião explicou que as categorias permitiam separar despesas como folha de pagamento, serviços, impostos, condomínio e outras referências utilizadas pela clínica.
 
 Também foi identificada a necessidade de preencher o valor total e associar corretamente o fornecedor para que os lançamentos fossem refletidos nos relatórios. A ausência desses dados produzia valores vazios ou incorretos.
 
-## 13. Visão Financeira
+## 14. Painel Visão Financeira
 
-Na reunião de 12/08/2026 foi apresentada a **Visão Financeira**, planejada para reunir os relatórios mais importantes de Contas a Pagar e Contas a Receber em uma visualização consolidada.
+Na reunião de 12/08/2026, foi apresentado um terceiro painel financeiro denominado **Visão Financeira**.
 
-Na apresentação de 09/10/2026, a visão financeira também foi descrita como um agrupamento de indicadores, incluindo saídas mensais efetivamente pagas e procedimentos vendidos no período.
+A finalidade era reunir os principais relatórios de Contas a Pagar e Contas a Receber em uma visualização consolidada, incluindo indicadores de entradas e saídas.
 
-O registro de 12/08/2026 informa que esse painel ainda estava em ajuste. Sua versão final e disponibilidade atual precisam ser confirmadas.
+Entre os exemplos mencionados estava o relatório de saídas mensais efetivamente pagas.
 
-## 14. Painel de Estoque
+O responsável informou que a Visão Financeira ainda estava em ajuste durante a reunião. Portanto, sua apresentação não deve ser interpretada como comprovação de que a versão final já estivesse concluída ou publicada naquele momento.
 
-O painel de Estoque foi apresentado em treinamentos de 29/09/2026 e 09/10/2026, após a demonstração de movimentações de entrada e saída.
+## 15. Painel de Estoque
+
+O painel de Estoque foi apresentado no contexto dos treinamentos de controle de estoque, especialmente em 29/09/2026.
 
 Os relatórios demonstrados permitiam consultar:
 - saldo acumulado por produto;
 - entradas e saídas;
 - movimentações por mês;
 - consumo por produto;
-- controle de lote;
+- lote;
 - datas de validade;
 - produtos próximos do vencimento nos próximos 90 dias;
 - custos associados às movimentações;
 - auditoria das entradas e saídas;
-- saldo e impacto em relação ao estoque mínimo.
+- saldo em relação ao estoque mínimo.
 
-No treinamento de 29/09/2026, foi utilizado um exemplo de entrada de 20 unidades e saída de 10, com apresentação de saldo consolidado de 10 unidades. Esse dado é exemplo de treinamento, não inventário físico da clínica.
+No treinamento de 29/09/2026, foi utilizado um exemplo de entrada de 20 unidades e saída de 10, com apresentação de saldo consolidado de 10 unidades. Esse valor é exemplo de treinamento, não inventário físico da clínica.
 
-## 15. Relatórios de consultas e desempenho por profissional
+## 16. Relatórios de consultas e desempenho por profissional
 
-Além do painel geral de consultas, as reuniões mostraram relatórios específicos para acompanhar o volume de consultas por profissional e por período.
+Além do painel Consultas, foram demonstrados relatórios específicos para acompanhar o volume de consultas por profissional e por período.
 
 Entre as dimensões mencionadas estavam:
 - consultas agendadas por profissional;
@@ -260,31 +330,42 @@ Entre as dimensões mencionadas estavam:
 - taxa de comparecimento;
 - consultas realizadas e faltas.
 
-A equipe solicitou que os dados fossem exibidos preferencialmente por mês. Durante a reunião de 23/07/2026, foi realizada a alteração de filtros de alguns relatórios que estavam considerando o ano inteiro.
+Na reunião de 12/08/2026, foram apresentados exemplos de taxa de comparecimento e percentual de faltas por mês. A equipe também discutiu quais relatórios deveriam ser disponibilizados para a pessoa responsável pelos agendamentos, sem necessariamente liberar todos os relatórios financeiros ou gerenciais.
 
-## 16. Relatórios de satisfação
+Os números exibidos naquela reunião eram exemplos históricos, dependentes dos filtros e dos registros existentes na conta.
 
-Na reunião de 09/10/2026 foi apresentado um conjunto de relatórios de pesquisa de satisfação.
+## 17. Relatórios de Pesquisa de Satisfação
 
-Os indicadores demonstrados incluíam:
+Na reunião de 09/10/2026, foi apresentada uma área de relatórios da pesquisa de satisfação.
+
+A tela mencionada incluía:
 - quantidade de respostas por classificação;
-- avaliações excelentes;
-- avaliações classificadas como boas ou como pontos a melhorar;
-- pesquisa de satisfação por procedimento;
+- avaliações Excelente;
+- avaliações Bom;
+- avaliações Pode melhorar;
+- satisfação por procedimento;
 - avaliações por profissional;
-- evolução da satisfação por mês;
+- evolução da satisfação;
 - detalhamento das respostas.
 
-A reunião apresentou também um exemplo de quantidade acumulada de respostas desde a configuração do sistema. Esses quantitativos se referiam ao histórico visualizado naquela data, não a uma série auditada ou atual.
+Durante a reunião, o responsável indicou que havia **140 respostas classificadas como Excelente** desde a configuração do sistema. Também informou que não havia respostas nas categorias Bom e Pode melhorar na visualização apresentada naquele momento.
 
-Durante o encontro, a equipe relatou erro ao abrir o link da avaliação em dispositivos móveis. Foi identificada uma inconsistência no endereço do link, e o responsável pelo projeto informou que faria a correção. A situação posterior deve ser confirmada.
+Esse número é histórico e corresponde à tela consultada em 09/10/2026. Não representa a satisfação atual de todos os pacientes.
 
-## 17. Relatórios do site institucional
+### 17.1 Problema no link de avaliação
 
-No treinamento de 06/11/2026 foi apresentada a área **Analisar** do HubSpot Content Starter, utilizada para consultar métricas do site.
+Na mesma reunião, a equipe relatou que pacientes estavam encontrando erro ao abrir o link de avaliação em dispositivos móveis.
+
+Durante a conferência, foi identificada uma divergência de grafia no endereço do link, relacionada ao uso do termo no plural. O responsável informou que faria a correção no modelo.
+
+A gravação comprova a identificação do problema e a correção proposta durante o encontro, mas a validação posterior do link na versão atualmente utilizada deve ser confirmada.
+
+## 18. Relatórios do Site Institucional e do Blog
+
+No treinamento de 06/11/2026, foi apresentada a área **Analisar** do HubSpot Content Starter, utilizada para consultar métricas do site e do blog.
 
 Os indicadores demonstrados incluíam:
-- volume de visitas e visualizações;
+- volume de visitas;
 - novos contatos por dia;
 - origem do tráfego;
 - tráfego direto;
@@ -294,96 +375,160 @@ Os indicadores demonstrados incluíam:
 - acessos por dispositivo;
 - quantidade de páginas consultadas;
 - sessões por período;
-- desempenho individual das páginas;
-- métricas do blog.
+- desempenho individual de páginas;
+- métricas do blog;
+- visitas por conteúdo publicado.
 
-Durante a reunião, foi citado um exemplo de 179 acessos e foram mencionadas duas visitas atribuídas a uma origem de IA. Esses números são registros da tela apresentada em 06/11/2026, não resultados atuais ou comprovação de evolução do tráfego.
+Durante a reunião, foi citado um exemplo de **179 acessos** e foram mencionadas duas visitas atribuídas a uma origem de IA. O responsável também demonstrou a consulta do desempenho de páginas individuais e dos artigos do blog.
 
-O treinamento mostrou também que era possível consultar o desempenho de cada página, selecionar diferentes gráficos e analisar as métricas em separado.
+### 18.1 Limite importante da demonstração
 
-## 18. Inventário resumido dos painéis e grupos identificados
+Na própria reunião de 06/11/2026, foi informado que o site antigo ainda estava no ar e que os registros de DNS para apontar o domínio ao novo site ainda seriam realizados. A configuração final da meta description e a revisão final também estavam pendentes naquele momento.
 
-A tabela abaixo reúne nomes e grupos que aparecem nas demonstrações. Alguns são identificados explicitamente como painéis; outros aparecem como áreas de relatório ou grupos dentro de uma apresentação. A lista não deve ser interpretada como confirmação definitiva de que cada linha corresponde a um dos 13 painéis informados.
+Por isso, os números apresentados em 06/11/2026 não devem ser atribuídos automaticamente ao novo site institucional publicado posteriormente. O período, a propriedade analisada e a versão do site precisam ser conferidos antes de qualquer comparação.
 
-| Painel ou grupo identificado | Área | Conteúdo demonstrado | Registro principal |
+## 19. Painéis identificados e grupos que não devem ser contados automaticamente como painéis
+
+A tabela abaixo separa os painéis explicitamente nomeados nas reuniões dos grupos de relatórios, atalhos e áreas de análise. Ela não representa a lista definitiva dos 13 painéis.
+
+| Nome ou referência | Classificação sustentada pelas evidências | Área | Registro |
 |---|---|---|---|
-| Consultas | Atendimento | Agendamentos, confirmações, cancelamentos, faltas, comparecimento e consultas por profissional | 23/07/2026 |
-| Visão Geral / Visão Executiva | Gestão | Visão consolidada de contatos, consultas, procedimentos, receita, ticket médio, origem e negócios | 23/07/2026 e 09/10/2026 |
-| Comercial | Comercial | Relatórios comerciais e acompanhamento de negócios | 09/10/2026 |
-| Clientes e Atendimento | Atendimento | Origem, pacientes ativos/inativos, novos contatos e procedimentos desejados | 09/10/2026 |
-| Marketing / Marketing 2 | Marketing | Formulários, captação e conversão de leads | 23/07/2026 e 09/10/2026 |
-| Redes Sociais | Marketing | Relatórios de redes sociais, incluindo Instagram | 09/10/2026 |
-| Anúncios | Marketing | Tráfego pago e gastos com anúncios | 09/10/2026 |
-| Contas a Receber | Financeiro | Valores a receber, recebidos, vencidos e parcelas por forma de pagamento | 12/08/2026 e 09/10/2026 |
-| Contas a Pagar | Financeiro | Despesas em aberto, pagas, vencidas, por categoria e por referência | 12/08/2026 e 09/10/2026 |
-| Visão Financeira | Financeiro | Visão consolidada de entradas, saídas e indicadores financeiros | 12/08/2026 e 09/10/2026 |
-| Estoque | Operacional | Saldo, entradas, saídas, consumo, lote, validade e custo | 29/09/2026 e 09/10/2026 |
-| Pesquisa de Satisfação | Atendimento | Respostas, classificações, satisfação por procedimento e profissional | 09/10/2026 |
-| Site / Análise do Site | Presença digital | Visitas, origem do tráfego, dispositivos, páginas e blog | 06/11/2026 |
+| Consultas | Painel explicitamente nomeado | Atendimento | 23/07/2026 |
+| Visão Geral | Painel em construção explicitamente nomeado | Gestão/CRM | 23/07/2026 |
+| Redes Sociais | Painel ou área separada de acompanhamento mencionada para Gabi | Marketing | 23/07/2026 |
+| Marketing 2 | Painel mencionado como ainda em ajuste | Marketing | 23/07/2026 |
+| Contas a Receber | Painel explicitamente apresentado | Financeiro | 12/08/2026 |
+| Contas a Pagar | Painel explicitamente apresentado | Financeiro | 12/08/2026 |
+| Visão Financeira | Painel explicitamente apresentado como em ajuste | Financeiro | 12/08/2026 |
+| Estoque | Painel de relatórios de estoque demonstrado | Operacional | 29/09/2026 |
+| Visão Executiva | Visão de caráter executivo apresentada; relação exata com Visão Geral a confirmar | Gestão | 09/10/2026 |
 
-**Importante:** os relatórios de procedimentos e protocolos aparecem em diferentes grupos e foram mencionados como relatórios que ainda seriam separados ou ajustados. Eles não foram incluídos como painéis independentes na tabela sem confirmação do nome e da estrutura.
+Os seguintes nomes aparecem como grupos de relatórios, relatórios individuais ou atalhos, sem comprovação suficiente de que cada um corresponda a painel independente:
+- Comercial;
+- Clientes e Atendimento;
+- Procedimentos;
+- Protocolos;
+- Anúncios;
+- Sites;
+- Pesquisa de Satisfação;
+- relatórios do site e do blog.
 
-## 19. Situação e pontos de validação
+O relatório “Anúncios”, “Sites” e “Redes Sociais” foi descrito em 09/10/2026 como três itens sem estrela destinados à Gabi. Esse trecho não confirma que fossem três painéis independentes.
+
+A classificação acima serve para orientar o inventário, não para substituir a conferência dos 13 nomes exatos na plataforma.
+
+## 20. Acesso aos relatórios e permissões
+
+As reuniões trataram da organização do acesso conforme as responsabilidades da equipe.
+
+Na reunião de 12/08/2026, foi discutido que determinados relatórios de consultas poderiam ser úteis à pessoa responsável pelos agendamentos, enquanto relatórios gerenciais e financeiros deveriam permanecer restritos à clínica e aos responsáveis correspondentes.
+
+Na reunião de 09/10/2026, o responsável explicou que três relatórios sem estrela — Anúncios, Sites e Redes Sociais — eram destinados à Gabi, enquanto os relatórios marcados como favoritos eram utilizados pela equipe principal.
+
+A gravação registra a apresentação dessa separação, mas não comprova a matriz final de permissões para todos os usuários. O acesso atual deve ser conferido individualmente na plataforma.
+
+## 21. Qualidade dos dados e validações identificadas
+
+As reuniões registraram pontos que afetam a confiabilidade dos indicadores:
+
+| Área | Ocorrência observada | Consequência ou validação necessária |
+|---|---|---|
+| Consultas | Protocolo marcado como realizado não aparecia em um relatório | Conferir filtros e correspondência com os registros do CRM |
+| Consultas | Alguns relatórios estavam filtrados pelo ano inteiro, embora a clínica precisasse de visão mensal | Ajustar e conferir o período padrão |
+| Visão Geral | Filtro de origem dos pacientes ainda precisava de ajuste | Confirmar a origem utilizada pelo relatório |
+| Contas a Pagar | Valor total não preenchido em alguns registros | Completar a propriedade correta e revisar os totais |
+| Contas a Pagar | Fornecedor não associado a algumas despesas | Conferir associações com empresas |
+| Contas a Receber | Uma visualização não apresentava o total esperado | Conferir filtro, período e registros de origem |
+| Pesquisa de Satisfação | Link de avaliação apresentava erro em dispositivos móveis | Testar o endereço corrigido |
+| Site | Métricas foram demonstradas antes da troca de DNS do domínio para o novo site | Confirmar a propriedade e o período antes de atribuir os dados ao novo site |
+| Estoque | Saldo demonstrado em exercício de treinamento | Conciliar com inventário físico antes de tratar como saldo real |
+
+A existência de um painel não comprova, por si só, a completude dos dados ou a validade de todos os filtros. Os indicadores devem ser conferidos com os registros de origem antes de serem utilizados como resultados do projeto.
+
+## 22. Situação documentada dos painéis e relatórios
 
 | Tema | Situação comprovada nas reuniões | Validação necessária |
 |---|---|---|
-| Consultas | Painel e relatórios demonstrados; filtros por período revisados | Conferir os filtros finais e a contabilização de consultas/protocolos |
-| Visão Geral / Visão Executiva | Estrutura apresentada, com alguns indicadores ainda em ajuste | Conferir a versão atual e a origem dos indicadores |
-| Comercial | Área de relatórios apresentada | Identificar relatórios e métricas atuais |
-| Clientes e Atendimento | Relatórios de origem, pacientes e procedimentos apresentados | Conferir dados, segmentações e filtros |
-| Marketing | Relatórios apresentados e permissões discutidas | Confirmar nome, conteúdo e acesso atual |
-| Redes Sociais e Anúncios | Grupos de relatórios apresentados para a equipe de marketing | Confirmar integração das contas e atualidade das métricas |
-| Contas a Receber | Painel e relatórios apresentados e testados em exemplos | Conferir cadastros, datas e consistência dos totais |
-| Contas a Pagar | Painel apresentado; problemas de preenchimento foram identificados | Conferir fornecedores e valores totais nos registros |
-| Visão Financeira | Painel apresentado como ainda em ajuste | Confirmar disponibilidade e configuração final |
-| Estoque | Relatórios de saldo e validade demonstrados | Conferir dados com o inventário físico |
-| Pesquisa de Satisfação | Relatórios apresentados; erro em link foi identificado | Confirmar correção do link e funcionamento dos envios |
-| Site | Área de análise demonstrada no treinamento | Conferir dados da versão pública e período de análise |
-| 13 painéis informados | Quantidade comunicada pelo responsável do projeto | Conferir os 13 painéis atuais, seus nomes e respectivos conteúdos |
+| Consultas | Painel e relatórios demonstrados; filtros mensais revisados | Conferir contabilização final de consultas e protocolos |
+| Visão Geral | Painel em construção em 23/07 | Conferir versão atual e origem dos indicadores |
+| Visão Executiva | Relatórios de caráter gerencial apresentados em outubro | Confirmar se corresponde ao painel Visão Geral ou se é estrutura separada |
+| Marketing 2 | Painel identificado como em ajuste em julho | Conferir nome, conteúdo e situação atual |
+| Redes Sociais | Relatórios e área específica demonstrados | Confirmar contas conectadas, filtros e métricas atuais |
+| Anúncios e Sites | Três atalhos/relatórios de Gabi apresentados em outubro | Conferir se são relatórios individuais ou parte de outro painel |
+| Contas a Receber | Painel e relatórios apresentados em agosto e outubro | Conferir cadastros, datas e consistência dos totais |
+| Contas a Pagar | Painel apresentado; problemas de preenchimento identificados | Conferir fornecedores e valores totais |
+| Visão Financeira | Painel apresentado como em ajuste em agosto | Confirmar configuração e disponibilidade atual |
+| Estoque | Painéis e relatórios de saldo e validade demonstrados | Conferir dados com o inventário físico |
+| Pesquisa de Satisfação | Relatórios apresentados; erro no link identificado | Confirmar correção e funcionamento do link |
+| Site e Blog | Área Analisar apresentada em 06/11/2026 | Confirmar período e se os dados correspondem ao novo site |
+| 13 painéis informados | Quantidade comunicada pelo responsável do projeto | Conferir os 13 nomes exatos, seus conteúdos e acessos |
 
-## 20. Procedimento para completar o inventário dos 13 painéis
+## 23. Procedimento para completar o inventário dos 13 painéis
 
-Antes de preencher definitivamente os arquivos `indicadores/painel-01.md` a `indicadores/painel-13.md`, é necessário consultar a lista de painéis disponível no ambiente e registrar para cada um:
+As fichas em indicadores/painel-01.md a indicadores/painel-13.md devem ser preenchidas somente após consultar a lista atual de painéis no ambiente.
 
-1. nome exato do painel;
-2. solução ou área de origem;
+Para cada painel, registrar:
+
+1. nome exato exibido na plataforma;
+2. área ou solução de origem;
 3. finalidade;
 4. relatórios incluídos;
 5. métricas e dimensões;
-6. período padrão e filtros;
+6. filtros padrão e período;
 7. público ou equipe que possui acesso;
-8. situação de validação;
-9. captura de tela autorizada e anonimizada.
+8. situação da validação;
+9. data da conferência;
+10. captura autorizada e anonimizada.
 
-Cada painel deverá possuir uma ficha individual, enquanto os relatórios pertencentes ao painel serão descritos dentro dessa ficha. Isso evita contar cada relatório como se fosse um painel separado.
+Cada ficha deve descrever o painel e listar os relatórios que pertencem a ele. Os relatórios não devem ser contados como novos painéis.
 
-## 21. Privacidade e cuidados com os dados
+Se um item apresentado nas reuniões for apenas um relatório individual, registrar essa informação no painel correspondente, sem criar uma ficha de painel independente.
+
+## 24. Privacidade e cuidados com os dados
 
 Os relatórios podem exibir dados de pacientes, profissionais, fornecedores, valores financeiros e desempenho operacional. Para publicação no GitHub:
 - não incluir nomes, telefones, e-mails ou identificadores de pacientes;
 - não publicar dados clínicos ou histórico de atendimento;
 - não divulgar valores financeiros individualizados;
-- utilizar valores agregados apenas quando o período e o contexto estiverem claros;
+- utilizar valores agregados somente quando o período e o contexto estiverem claros;
 - ocultar dados de fornecedores, documentos fiscais, contas e informações comerciais confidenciais;
 - remover links administrativos e informações de acesso;
 - utilizar capturas anonimizadas ou dados de teste.
 
-## 22. Evidências relacionadas
+## 25. Evidências relacionadas
 
-As evidências dos relatórios deverão ser organizadas em `evidencias/06-relatorios-e-indicadores/`, separando capturas de painéis e relatórios individuais.
+As evidências deverão ser organizadas em evidencias/06-relatorios-e-indicadores/, separando capturas de painéis e relatórios individuais.
 
 Registros utilizados na elaboração:
-- **23/07/2026:** painel de consultas, filtros por período e visão geral em desenvolvimento;
-- **12/08/2026:** painéis de Contas a Pagar, Contas a Receber e Visão Financeira;
-- **09/10/2026:** visão executiva, comercial, clientes e atendimento, marketing, redes sociais, anúncios, financeiro, consultas, estoque e satisfação;
-- **06/11/2026:** área de análise do site e métricas de tráfego.
+- **23/07/2026 — [Sync] Dra Luiza Lopes & HAL Company 23_07:** painel Consultas, filtros mensais, relatórios de procedimentos e Visão Geral em construção.
+- **12/08/2026 — [Treinamento + Encerramento de Projeto] Dra Luiza & HAL Company:** painéis Contas a Pagar, Contas a Receber e Visão Financeira, com revisão dos dados financeiros.
+- **29/09/2026 — [Treinamento] Controle de estoque 29_09:** relatório/painel de estoque após demonstração de entradas e saídas.
+- **09/10/2026 — [Treinamento Receitas Médicas] Dra Luiza & Hal Company:** relatórios disponíveis, favoritos, relatórios destinados à Gabi, pesquisa de satisfação e relatórios financeiros.
+- **06/11/2026 — [Sync] Dra Luiza Lopes & HAL Company 06_11:** área Analisar do Content Starter, métricas do site e blog.
 
-As gravações completas permanecem no ambiente autorizado. O repositório público deve conter somente capturas aprovadas e anonimizadas.
+As gravações completas permanecem no ambiente autorizado de Teams/SharePoint. O repositório público deve conter somente capturas aprovadas e anonimizadas.
 
-## 23. Síntese
+## 26. Documentação técnica relacionada
 
-As reuniões demonstram que foram construídos e apresentados painéis e relatórios para acompanhar consultas, atendimento, clientes, procedimentos, protocolos, marketing, redes sociais, anúncios, finanças, estoque, satisfação e desempenho do site institucional.
+| Documento | Conteúdo |
+|---|---|
+| solucoes/marketing-hub-pro/indicadores-de-marketing.md | Métricas de redes sociais, anúncios, e-mail, formulários e tráfego |
+| documentacao/06-site-institucional.md | Relatórios de visita, origem e desempenho do site e blog |
+| documentacao/07-marketing-digital.md | Atividades e indicadores de marketing digital |
+| documentacao/08-crm-e-processos-comerciais.md | CRM, consultas, procedimentos e acompanhamento comercial |
+| documentacao/10-controle-de-estoque.md | Controle de estoque e relatórios de saldo e validade |
+| documentacao/11-controle-financeiro.md | Contas a Pagar, Contas a Receber e painéis financeiros |
+| indicadores/README.md | Orientações para inventariar os 13 painéis |
+| indicadores/painel-01.md a indicadores/painel-13.md | Fichas individuais a preencher após conferência |
 
-O responsável pelo projeto informou a existência de 13 painéis, mas as transcrições consultadas não apresentam uma lista única e completa com os nomes exatos dos 13 painéis. Por isso, este documento apresenta os grupos e nomes identificados nas reuniões, diferencia painel de relatório e mantém como pendência a conferência individual dos 13 itens no ambiente HubSpot.
+## 27. Síntese
 
-Também foram registradas situações em que filtros e dados precisavam de ajuste, especialmente nos relatórios de consultas, nos valores financeiros e no link da pesquisa de satisfação. Os indicadores só deverão ser utilizados para análise de resultados depois de confirmados os filtros, o período, a completude dos registros e a situação de validação de cada painel.
+As reuniões demonstram a utilização de painéis e relatórios para acompanhar consultas, atendimento, clientes, procedimentos, protocolos, marketing, redes sociais, anúncios, finanças, estoque, satisfação e desempenho do site institucional.
+
+Entre os painéis explicitamente nomeados estão Consultas, Visão Geral, Marketing 2, Contas a Pagar, Contas a Receber e Visão Financeira, além das áreas de redes sociais e estoque demonstradas em momentos distintos. Outros nomes, como Comercial, Clientes e Atendimento, Anúncios, Sites e Pesquisa de Satisfação, aparecem nas fontes como grupos ou relatórios, sem comprovação suficiente para serem contados automaticamente como painéis independentes.
+
+O responsável pelo projeto informou a existência de 13 painéis no total. As transcrições consultadas não fornecem uma lista completa e validada dos 13 nomes. Por isso, o documento mantém as fichas individuais como modelos pendentes de conferência e diferencia painel de relatório.
+
+Também foram registradas situações em que filtros e dados precisavam de ajuste, especialmente nos relatórios de consultas, nos valores financeiros e no link da pesquisa de satisfação. As métricas do site apresentadas em 06/11/2026 foram consultadas antes da troca de DNS para o novo site, portanto não devem ser atribuídas automaticamente à nova versão publicada.
+
+Os indicadores só deverão ser utilizados como resultados consolidados depois de confirmados os nomes dos painéis, os filtros, os períodos, a completude dos registros e a situação de validação de cada relatório.
