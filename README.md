@@ -14,7 +14,7 @@ O projeto envolveu três soluções HubSpot, com finalidades distintas:
 
 Também foram documentadas atividades relacionadas a controle de estoque, contas a pagar, contas a receber, procedimentos, protocolos, treinamentos e relatórios. Quando a evidência não identifica a ferramenta ou o módulo com segurança, o processo é descrito sem atribuição presumida.
 
-O site institucional foi confirmado como publicado e no ar pelo responsável pelo projeto. A URL pública e a data exata da publicação ainda precisam ser registradas.
+O site institucional foi confirmado como publicado e no ar pelo responsável pelo projeto. A URL pública registrada é [www.draluizalopes.com](https://www.draluizalopes.com/); a data exata da publicação ainda precisa ser confirmada.
 
 ## Documentação acadêmica
 
@@ -45,6 +45,8 @@ O site institucional foi confirmado como publicado e no ar pelo responsável pel
 
 ## Processos operacionais
 
+O [índice dos processos operacionais](processos/README.md) resume o escopo, as rotinas documentadas e os pontos que ainda dependem de validação.
+
 - [Procedimentos](processos/procedimentos.md)
 - [Contas a pagar](processos/contas-a-pagar.md)
 - [Contas a receber](processos/contas-a-receber.md)
@@ -67,7 +69,7 @@ A pasta [diagramas/](diagramas/README.md) reúne quatro diagramas funcionais: vi
 |---|---|
 | 16 documentos acadêmicos | Publicados |
 | Documentação técnica das três soluções | Estruturada no repositório |
-| Site institucional | Publicação confirmada; URL e data exata a registrar |
+| Site institucional | Publicação confirmada; URL pública registrada; data exata da publicação a confirmar |
 | 13 painéis | Quantidade informada; inventário preliminar preenchido; conciliação dos 13 nomes, relatórios e filtros ainda necessária |
 | Evidências visuais | Inventário e orientações publicados; capturas autorizadas e anonimizadas ainda a inserir |
 | Diagramas | Quatro diagramas funcionais publicados; validação das configurações atuais permanece necessária |
